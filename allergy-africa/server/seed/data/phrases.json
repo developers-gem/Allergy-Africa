@@ -1,0 +1,26 @@
+[
+  {
+    "key": "peanut",
+    "english": "I am allergic to groundnut (peanut).",
+    "category": "declare",
+    "order": 0
+  },
+  {
+    "key": "noCrayfish",
+    "english": "Please do not add crayfish or fish.",
+    "category": "request",
+    "order": 1
+  },
+  {
+    "key": "whatsInside",
+    "english": "What ingredients are in this food?",
+    "category": "ask",
+    "order": 2
+  },
+  {
+    "key": "emergency",
+    "english": "I need help — call a doctor.",
+    "category": "emergency",
+    "order": 3
+  }
+]

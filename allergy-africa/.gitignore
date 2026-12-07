@@ -1,0 +1,30 @@
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Environment files: never commit real values
+.env
+.env.*
+!.env.example
+
+# Local MongoDB data created by `npm run db:local`
+server/.local-mongo/
+server/uploads/
+
+# Output of npm run test:qa
+qa-report.json
+
+# Database backups (contain personal data)
+backups/
+server/backups/
+*.ndjson.gz
+
+# Output of the AI evaluation and smoke tests
+server/ai-eval-report.json
+prod-smoke-report.json
+client/sourcemaps/

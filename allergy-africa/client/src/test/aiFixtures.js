@@ -1,0 +1,31 @@
+/** A minimal AI analysis (POST /ai/analyze) for component tests. */
+export const baseResult = {
+  id: "a1",
+  saved: true,
+  feedbackToken: null,
+  mode: "meal_description",
+  summary: "A stew.",
+  identifiedDish: "",
+  detectedIngredients: [],
+  allergens: [],
+  uncertainIngredients: [],
+  crossContaminationRisks: [],
+  ingredientExplanations: [],
+  recipeVariations: [],
+  possibleSubstitutions: [],
+  questionsForVendor: [{ question: "Did you use groundnut?", english: "Did you use groundnut?" }],
+  safetyWarnings: [
+    {
+      code: "no_guarantee",
+      severity: "high",
+      message: "This is not a guarantee that any food is safe for you.",
+    },
+  ],
+  emergency: false,
+  answerLanguage: "en",
+  answerLanguageName: "English",
+  requiresHumanVerification: true,
+  reference: { dishes: [], ingredients: [] },
+  disclaimer: "AI-generated guidance for education only.",
+  meta: { model: "google/gemini-3-flash-preview", generatedAt: "2026-12-05T10:00:00Z" },
+};

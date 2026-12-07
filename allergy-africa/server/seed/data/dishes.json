@@ -1,0 +1,1503 @@
+[
+  {
+    "slug": "groundnut-soup",
+    "name": "Groundnut Soup",
+    "description": "Rich peanut-based soup with meat or fish.",
+    "originLabel": "Ghana",
+    "localNames": [
+      {
+        "text": "Nkate nkwan",
+        "language": "tw",
+        "label": "Twi"
+      },
+      {
+        "text": "Ọbẹ̀ ẹ̀pà",
+        "language": "yo",
+        "label": "Yoruba"
+      },
+      {
+        "text": "Miyan gyaɗa",
+        "language": "ha",
+        "label": "Hausa"
+      }
+    ],
+    "ingredients": [
+      {
+        "ingredient": "roasted-groundnut-paste",
+        "displayName": "Roasted groundnut paste",
+        "prevalence": "always",
+        "note": "The base of the soup — peanut in every spoonful."
+      },
+      {
+        "ingredient": "goat-meat-or-chicken",
+        "displayName": "Goat meat or chicken",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "smoked-fish-koobi-or-herring",
+        "displayName": "Smoked fish (koobi or herring)",
+        "prevalence": "always",
+        "note": "Often flaked into the broth for depth."
+      },
+      {
+        "ingredient": "tomatoes-onion-pepper",
+        "displayName": "Tomatoes, onion, pepper",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "seasoning-cubes",
+        "displayName": "Seasoning cubes",
+        "prevalence": "always",
+        "note": "Some brands contain soy or wheat — check labels."
+      },
+      {
+        "ingredient": "ginger-garlic",
+        "displayName": "Ginger, garlic",
+        "prevalence": "always",
+        "note": ""
+      }
+    ],
+    "hiddenIngredients": [
+      {
+        "name": "Smoked fish",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      },
+      {
+        "name": "Bouillon cubes",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      }
+    ],
+    "declaredAllergens": [
+      {
+        "allergen": "peanut",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      },
+      {
+        "allergen": "fish",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      }
+    ],
+    "allergenDeclarationRecorded": true,
+    "originalRecord": {
+      "source": "Lovable prototype, src/data/dishes.ts",
+      "name": "Groundnut Soup",
+      "local": "Nkate nkwan (Twi)",
+      "region": "Ghana",
+      "description": "Rich peanut-based soup with meat or fish.",
+      "allergens": [
+        "Peanut",
+        "Fish"
+      ],
+      "hidden": [
+        "Smoked fish",
+        "Bouillon cubes"
+      ]
+    }
+  },
+  {
+    "slug": "egusi-soup",
+    "name": "Egusi Soup",
+    "description": "Ground melon seed soup with leafy greens.",
+    "originLabel": "Nigeria",
+    "localNames": [
+      {
+        "text": "Ọbẹ̀ ẹ̀gúsí",
+        "language": "yo",
+        "label": "Yoruba"
+      },
+      {
+        "text": "Ofe egwusi",
+        "language": "ig",
+        "label": "Igbo"
+      }
+    ],
+    "ingredients": [
+      {
+        "ingredient": "ground-egusi-melon-seeds",
+        "displayName": "Ground egusi (melon seeds)",
+        "prevalence": "always",
+        "note": "A seed, not a nut — rare seed allergy possible."
+      },
+      {
+        "ingredient": "palm-oil",
+        "displayName": "Palm oil",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "ground-crayfish",
+        "displayName": "Ground crayfish",
+        "prevalence": "always",
+        "note": "Added to almost every pot, even when not listed."
+      },
+      {
+        "ingredient": "stockfish-okporoko",
+        "displayName": "Stockfish (okporoko)",
+        "prevalence": "always",
+        "note": "Dried cod; flavours the whole soup."
+      },
+      {
+        "ingredient": "dried-or-smoked-fish",
+        "displayName": "Dried or smoked fish",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "iru-ogiri-fermented-locust-bean-or-seeds",
+        "displayName": "Iru / ogiri (fermented locust bean or seeds)",
+        "prevalence": "always",
+        "note": "Fermented legume or seed seasoning."
+      },
+      {
+        "ingredient": "bitter-leaf-ugu-or-spinach",
+        "displayName": "Bitter leaf, ugu or spinach",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "seasoning-cubes",
+        "displayName": "Seasoning cubes",
+        "prevalence": "always",
+        "note": ""
+      }
+    ],
+    "hiddenIngredients": [
+      {
+        "name": "Crayfish powder",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      },
+      {
+        "name": "Stockfish",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      }
+    ],
+    "declaredAllergens": [
+      {
+        "allergen": "fish",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      },
+      {
+        "allergen": "shellfish",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      }
+    ],
+    "allergenDeclarationRecorded": true,
+    "originalRecord": {
+      "source": "Lovable prototype, src/data/dishes.ts",
+      "name": "Egusi Soup",
+      "local": "Ọbẹ̀ ẹ̀gúsí (Yoruba)",
+      "region": "Nigeria",
+      "description": "Ground melon seed soup with leafy greens.",
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "hidden": [
+        "Crayfish powder",
+        "Stockfish"
+      ]
+    }
+  },
+  {
+    "slug": "suya",
+    "name": "Suya",
+    "description": "Spiced grilled skewered beef.",
+    "originLabel": "Nigeria / Niger",
+    "localNames": [
+      {
+        "text": "Tsire",
+        "language": "ha",
+        "label": "Hausa"
+      }
+    ],
+    "ingredients": [
+      {
+        "ingredient": "thin-sliced-beef-or-chicken",
+        "displayName": "Thin-sliced beef or chicken",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "yaji-spice",
+        "displayName": "Yaji spice",
+        "prevalence": "always",
+        "note": "Made from ground kuli-kuli (defatted peanut) — the main hazard."
+      },
+      {
+        "ingredient": "groundnut-oil",
+        "displayName": "Groundnut oil",
+        "prevalence": "always",
+        "note": "Often brushed on while grilling."
+      },
+      {
+        "ingredient": "ginger-chilli-garlic-onion-powder",
+        "displayName": "Ginger, chilli, garlic, onion powder",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "seasoning-cubes",
+        "displayName": "Seasoning cubes",
+        "prevalence": "always",
+        "note": ""
+      }
+    ],
+    "hiddenIngredients": [
+      {
+        "name": "Yaji spice is made with ground kuli-kuli (peanut)",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      }
+    ],
+    "declaredAllergens": [
+      {
+        "allergen": "peanut",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      }
+    ],
+    "allergenDeclarationRecorded": true,
+    "originalRecord": {
+      "source": "Lovable prototype, src/data/dishes.ts",
+      "name": "Suya",
+      "local": "Tsire (Hausa)",
+      "region": "Nigeria / Niger",
+      "description": "Spiced grilled skewered beef.",
+      "allergens": [
+        "Peanut"
+      ],
+      "hidden": [
+        "Yaji spice is made with ground kuli-kuli (peanut)"
+      ]
+    }
+  },
+  {
+    "slug": "moi-moi",
+    "name": "Moi Moi",
+    "description": "Steamed bean pudding.",
+    "originLabel": "Nigeria",
+    "localNames": [
+      {
+        "text": "Ọ̀lẹ̀lẹ̀",
+        "language": "yo",
+        "label": "Yoruba"
+      },
+      {
+        "text": "Mai mai",
+        "language": "ig",
+        "label": "Igbo"
+      }
+    ],
+    "ingredients": [
+      {
+        "ingredient": "peeled-black-eyed-beans",
+        "displayName": "Peeled black-eyed beans",
+        "prevalence": "always",
+        "note": "A legume; cross-reactive in some peanut-allergic people."
+      },
+      {
+        "ingredient": "red-bell-pepper-onion-scotch-bonnet",
+        "displayName": "Red bell pepper, onion, scotch bonnet",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "palm-or-vegetable-oil",
+        "displayName": "Palm or vegetable oil",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "boiled-eggs",
+        "displayName": "Boiled eggs",
+        "prevalence": "always",
+        "note": "Often hidden inside each wrap."
+      },
+      {
+        "ingredient": "ground-crayfish",
+        "displayName": "Ground crayfish",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "corned-beef-or-sardines",
+        "displayName": "Corned beef or sardines",
+        "prevalence": "always",
+        "note": "Common in party versions."
+      },
+      {
+        "ingredient": "seasoning-cubes",
+        "displayName": "Seasoning cubes",
+        "prevalence": "always",
+        "note": ""
+      }
+    ],
+    "hiddenIngredients": [
+      {
+        "name": "Boiled eggs",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      },
+      {
+        "name": "Crayfish",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      },
+      {
+        "name": "Corned fish",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      }
+    ],
+    "declaredAllergens": [
+      {
+        "allergen": "egg",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      },
+      {
+        "allergen": "fish",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      },
+      {
+        "allergen": "shellfish",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      }
+    ],
+    "allergenDeclarationRecorded": true,
+    "originalRecord": {
+      "source": "Lovable prototype, src/data/dishes.ts",
+      "name": "Moi Moi",
+      "local": "Ọ̀lẹ̀lẹ̀ (Yoruba)",
+      "region": "Nigeria",
+      "description": "Steamed bean pudding.",
+      "allergens": [
+        "Egg",
+        "Fish",
+        "Shellfish"
+      ],
+      "hidden": [
+        "Boiled eggs",
+        "Crayfish",
+        "Corned fish"
+      ]
+    }
+  },
+  {
+    "slug": "chin-chin",
+    "name": "Chin Chin",
+    "description": "Crunchy fried dough snack.",
+    "originLabel": "West Africa",
+    "localNames": [],
+    "ingredients": [
+      {
+        "ingredient": "wheat-flour",
+        "displayName": "Wheat flour",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "eggs",
+        "displayName": "Eggs",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "butter-or-margarine",
+        "displayName": "Butter or margarine",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "evaporated-or-powdered-milk",
+        "displayName": "Evaporated or powdered milk",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "sugar-nutmeg",
+        "displayName": "Sugar, nutmeg",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "vegetable-or-groundnut-oil-for-frying",
+        "displayName": "Vegetable or groundnut oil for frying",
+        "prevalence": "always",
+        "note": "Frying oil is often groundnut oil."
+      }
+    ],
+    "hiddenIngredients": [
+      {
+        "name": "Butter",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      },
+      {
+        "name": "Evaporated milk",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      }
+    ],
+    "declaredAllergens": [
+      {
+        "allergen": "wheat",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      },
+      {
+        "allergen": "egg",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      },
+      {
+        "allergen": "milk",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      }
+    ],
+    "allergenDeclarationRecorded": true,
+    "originalRecord": {
+      "source": "Lovable prototype, src/data/dishes.ts",
+      "name": "Chin Chin",
+      "local": "Chin chin",
+      "region": "West Africa",
+      "description": "Crunchy fried dough snack.",
+      "allergens": [
+        "Wheat",
+        "Egg",
+        "Milk"
+      ],
+      "hidden": [
+        "Butter",
+        "Evaporated milk"
+      ]
+    }
+  },
+  {
+    "slug": "puff-puff",
+    "name": "Puff-Puff",
+    "description": "Sweet fried dough balls.",
+    "originLabel": "Pan-African",
+    "localNames": [
+      {
+        "text": "Bofrot",
+        "language": "tw",
+        "label": "Ghana"
+      },
+      {
+        "text": "Mandazi",
+        "language": "sw",
+        "label": "East Africa"
+      }
+    ],
+    "ingredients": [
+      {
+        "ingredient": "wheat-flour",
+        "displayName": "Wheat flour",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "yeast-sugar-water",
+        "displayName": "Yeast, sugar, water",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "nutmeg",
+        "displayName": "Nutmeg",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "egg-or-milk",
+        "displayName": "Egg or milk (some recipes)",
+        "prevalence": "sometimes",
+        "note": ""
+      },
+      {
+        "ingredient": "coconut-milk-mandazi",
+        "displayName": "Coconut milk (mandazi)",
+        "prevalence": "always",
+        "note": "Coconut — rarely allergenic but flag if sensitive."
+      },
+      {
+        "ingredient": "groundnut-or-vegetable-oil",
+        "displayName": "Groundnut or vegetable oil",
+        "prevalence": "always",
+        "note": "Shared frying oil is a cross-contact risk."
+      }
+    ],
+    "hiddenIngredients": [
+      {
+        "name": "Some recipes use egg or milk",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      },
+      {
+        "name": "Coconut milk (mandazi)",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      }
+    ],
+    "declaredAllergens": [
+      {
+        "allergen": "wheat",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      }
+    ],
+    "allergenDeclarationRecorded": true,
+    "originalRecord": {
+      "source": "Lovable prototype, src/data/dishes.ts",
+      "name": "Puff-Puff",
+      "local": "Bofrot (Ghana), Mandazi (East Africa)",
+      "region": "Pan-African",
+      "description": "Sweet fried dough balls.",
+      "allergens": [
+        "Wheat"
+      ],
+      "hidden": [
+        "Some recipes use egg or milk",
+        "Coconut milk (mandazi)"
+      ]
+    }
+  },
+  {
+    "slug": "mafe",
+    "name": "Mafé",
+    "description": "Peanut butter stew with meat and vegetables.",
+    "originLabel": "Senegal / Mali",
+    "localNames": [
+      {
+        "text": "Maafe / Tigadèguèna",
+        "language": null,
+        "label": "Bambara"
+      },
+      {
+        "text": "Mafe (domoda)",
+        "language": "wo",
+        "label": "Wolof"
+      }
+    ],
+    "ingredients": [
+      {
+        "ingredient": "peanut-butter-or-paste",
+        "displayName": "Peanut butter or paste",
+        "prevalence": "always",
+        "note": "Main thickener."
+      },
+      {
+        "ingredient": "lamb-beef-or-chicken",
+        "displayName": "Lamb, beef or chicken",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "tomato-paste-onion",
+        "displayName": "Tomato paste, onion",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "sweet-potato-cabbage-carrot",
+        "displayName": "Sweet potato, cabbage, carrot",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "fish-sauce-or-dried-fish",
+        "displayName": "Fish sauce or dried fish (some homes)",
+        "prevalence": "sometimes",
+        "note": ""
+      },
+      {
+        "ingredient": "seasoning-cubes",
+        "displayName": "Maggi / seasoning cubes",
+        "prevalence": "always",
+        "note": ""
+      }
+    ],
+    "hiddenIngredients": [
+      {
+        "name": "Fish sauce in some versions",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      }
+    ],
+    "declaredAllergens": [
+      {
+        "allergen": "peanut",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      }
+    ],
+    "allergenDeclarationRecorded": true,
+    "originalRecord": {
+      "source": "Lovable prototype, src/data/dishes.ts",
+      "name": "Mafé",
+      "local": "Maafe / Tigadèguèna (Bambara)",
+      "region": "Senegal / Mali",
+      "description": "Peanut butter stew with meat and vegetables.",
+      "allergens": [
+        "Peanut"
+      ],
+      "hidden": [
+        "Fish sauce in some versions"
+      ]
+    }
+  },
+  {
+    "slug": "thieboudienne",
+    "name": "Thieboudienne",
+    "description": "Fish and rice with vegetables.",
+    "originLabel": "Senegal",
+    "localNames": [
+      {
+        "text": "Ceebu jën",
+        "language": "wo",
+        "label": "Wolof"
+      }
+    ],
+    "ingredients": [
+      {
+        "ingredient": "broken-rice",
+        "displayName": "Broken rice",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "whole-fish-thiof",
+        "displayName": "Whole fish (thiof)",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "guedj-fermented-dried-fish",
+        "displayName": "Guedj (fermented dried fish)",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "yeet-fermented-sea-snail",
+        "displayName": "Yeet (fermented sea snail)",
+        "prevalence": "always",
+        "note": "A mollusc used for flavour."
+      },
+      {
+        "ingredient": "rof-stuffing-parsley-garlic-chilli",
+        "displayName": "Rof stuffing: parsley, garlic, chilli",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "tomato-paste-cabbage-carrot-cassava-aubergine",
+        "displayName": "Tomato paste, cabbage, carrot, cassava, aubergine",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "seasoning-cubes",
+        "displayName": "Seasoning cubes",
+        "prevalence": "always",
+        "note": ""
+      }
+    ],
+    "hiddenIngredients": [
+      {
+        "name": "Guedj (fermented dried fish)",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      },
+      {
+        "name": "Yeet (fermented sea snail) — shellfish",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      }
+    ],
+    "declaredAllergens": [
+      {
+        "allergen": "fish",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      }
+    ],
+    "allergenDeclarationRecorded": true,
+    "originalRecord": {
+      "source": "Lovable prototype, src/data/dishes.ts",
+      "name": "Thieboudienne",
+      "local": "Ceebu jën (Wolof)",
+      "region": "Senegal",
+      "description": "Fish and rice with vegetables.",
+      "allergens": [
+        "Fish"
+      ],
+      "hidden": [
+        "Guedj (fermented dried fish)",
+        "Yeet (fermented sea snail) — shellfish"
+      ]
+    }
+  },
+  {
+    "slug": "injera-with-wat",
+    "name": "Injera with Wat",
+    "description": "Teff flatbread with spiced stews.",
+    "originLabel": "Ethiopia / Eritrea",
+    "localNames": [
+      {
+        "text": "እንጀራ",
+        "language": "am",
+        "label": "Amharic"
+      },
+      {
+        "text": "እንጀራ በወጥ",
+        "language": "am",
+        "label": "Amharic"
+      }
+    ],
+    "ingredients": [
+      {
+        "ingredient": "teff-flour-injera",
+        "displayName": "Teff flour (injera)",
+        "prevalence": "always",
+        "note": "Naturally gluten-free…"
+      },
+      {
+        "ingredient": "wheat-or-barley-blended-in",
+        "displayName": "Wheat or barley blended in",
+        "prevalence": "always",
+        "note": "…but many restaurants mix in wheat flour."
+      },
+      {
+        "ingredient": "niter-kibbeh-spiced-clarified-butter",
+        "displayName": "Niter kibbeh (spiced clarified butter)",
+        "prevalence": "always",
+        "note": "Used generously in wats."
+      },
+      {
+        "ingredient": "berbere-spice",
+        "displayName": "Berbere spice",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "hard-boiled-eggs-doro-wat",
+        "displayName": "Hard-boiled eggs (doro wat)",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "ayib-fresh-cheese",
+        "displayName": "Ayib (fresh cheese)",
+        "prevalence": "always",
+        "note": "Often served alongside."
+      },
+      {
+        "ingredient": "lentils-chicken-or-beef",
+        "displayName": "Lentils, chicken or beef",
+        "prevalence": "always",
+        "note": ""
+      }
+    ],
+    "hiddenIngredients": [
+      {
+        "name": "Niter kibbeh (spiced butter)",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      },
+      {
+        "name": "Wheat or barley blended into injera",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      }
+    ],
+    "declaredAllergens": [
+      {
+        "allergen": "milk",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      }
+    ],
+    "allergenDeclarationRecorded": true,
+    "originalRecord": {
+      "source": "Lovable prototype, src/data/dishes.ts",
+      "name": "Injera with Wat",
+      "local": "እንጀራ (Amharic)",
+      "region": "Ethiopia / Eritrea",
+      "description": "Teff flatbread with spiced stews.",
+      "allergens": [
+        "Milk"
+      ],
+      "hidden": [
+        "Niter kibbeh (spiced butter)",
+        "Wheat or barley blended into injera"
+      ]
+    }
+  },
+  {
+    "slug": "chapati",
+    "name": "Chapati",
+    "description": "Layered pan-fried flatbread.",
+    "originLabel": "East Africa",
+    "localNames": [
+      {
+        "text": "Chapati",
+        "language": "sw",
+        "label": "Swahili"
+      }
+    ],
+    "ingredients": [
+      {
+        "ingredient": "wheat-flour",
+        "displayName": "Wheat flour",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "water-salt-sugar",
+        "displayName": "Water, salt, sugar",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "oil-or-ghee",
+        "displayName": "Oil or ghee",
+        "prevalence": "always",
+        "note": "Ghee is clarified butter."
+      },
+      {
+        "ingredient": "milk",
+        "displayName": "Milk (some recipes)",
+        "prevalence": "sometimes",
+        "note": ""
+      }
+    ],
+    "hiddenIngredients": [
+      {
+        "name": "Ghee or milk in some recipes",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      }
+    ],
+    "declaredAllergens": [
+      {
+        "allergen": "wheat",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      }
+    ],
+    "allergenDeclarationRecorded": true,
+    "originalRecord": {
+      "source": "Lovable prototype, src/data/dishes.ts",
+      "name": "Chapati",
+      "local": "Chapati (Swahili)",
+      "region": "East Africa",
+      "description": "Layered pan-fried flatbread.",
+      "allergens": [
+        "Wheat"
+      ],
+      "hidden": [
+        "Ghee or milk in some recipes"
+      ]
+    }
+  },
+  {
+    "slug": "kuli-kuli",
+    "name": "Kuli-Kuli",
+    "description": "Fried peanut paste snack.",
+    "originLabel": "Nigeria / Benin",
+    "localNames": [
+      {
+        "text": "Kuli-kuli",
+        "language": "ha",
+        "label": "Hausa"
+      }
+    ],
+    "ingredients": [
+      {
+        "ingredient": "roasted-groundnuts-pressed",
+        "displayName": "Roasted groundnuts, pressed",
+        "prevalence": "always",
+        "note": "Essentially pure peanut."
+      },
+      {
+        "ingredient": "ginger-chilli-salt",
+        "displayName": "Ginger, chilli, salt",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "groundnut-oil-for-frying",
+        "displayName": "Groundnut oil for frying",
+        "prevalence": "always",
+        "note": ""
+      }
+    ],
+    "hiddenIngredients": [
+      {
+        "name": "Also ground into suya spice and salads",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      }
+    ],
+    "declaredAllergens": [
+      {
+        "allergen": "peanut",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      }
+    ],
+    "allergenDeclarationRecorded": true,
+    "originalRecord": {
+      "source": "Lovable prototype, src/data/dishes.ts",
+      "name": "Kuli-Kuli",
+      "local": "Kuli-kuli (Hausa)",
+      "region": "Nigeria / Benin",
+      "description": "Fried peanut paste snack.",
+      "allergens": [
+        "Peanut"
+      ],
+      "hidden": [
+        "Also ground into suya spice and salads"
+      ]
+    }
+  },
+  {
+    "slug": "ogbono-soup",
+    "name": "Ogbono Soup",
+    "description": "Draw soup from wild mango seeds.",
+    "originLabel": "Nigeria",
+    "localNames": [
+      {
+        "text": "Ofe Ogbono",
+        "language": "ig",
+        "label": "Igbo"
+      },
+      {
+        "text": "Ofe ogbono",
+        "language": "ig",
+        "label": "Igbo"
+      }
+    ],
+    "ingredients": [
+      {
+        "ingredient": "ground-ogbono-wild-mango-seed",
+        "displayName": "Ground ogbono (wild mango seed)",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "palm-oil",
+        "displayName": "Palm oil",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "ground-crayfish",
+        "displayName": "Ground crayfish",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "periwinkle-isam",
+        "displayName": "Periwinkle (isam)",
+        "prevalence": "always",
+        "note": "Small sea snails."
+      },
+      {
+        "ingredient": "stockfish-and-dried-fish",
+        "displayName": "Stockfish and dried fish",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "assorted-meat",
+        "displayName": "Assorted meat",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "ugu-or-okra",
+        "displayName": "Ugu or okra",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "seasoning-cubes",
+        "displayName": "Seasoning cubes",
+        "prevalence": "always",
+        "note": ""
+      }
+    ],
+    "hiddenIngredients": [
+      {
+        "name": "Crayfish",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      },
+      {
+        "name": "Periwinkle",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      },
+      {
+        "name": "Stockfish",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      }
+    ],
+    "declaredAllergens": [
+      {
+        "allergen": "fish",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      },
+      {
+        "allergen": "shellfish",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      }
+    ],
+    "allergenDeclarationRecorded": true,
+    "originalRecord": {
+      "source": "Lovable prototype, src/data/dishes.ts",
+      "name": "Ogbono Soup",
+      "local": "Ofe Ogbono (Igbo)",
+      "region": "Nigeria",
+      "description": "Draw soup from wild mango seeds.",
+      "allergens": [
+        "Fish",
+        "Shellfish"
+      ],
+      "hidden": [
+        "Crayfish",
+        "Periwinkle",
+        "Stockfish"
+      ]
+    }
+  },
+  {
+    "slug": "bobotie",
+    "name": "Bobotie",
+    "description": "Spiced minced meat bake with egg topping.",
+    "originLabel": "South Africa",
+    "localNames": [
+      {
+        "text": "Bobotie",
+        "language": "zu",
+        "label": "Afrikaans"
+      }
+    ],
+    "ingredients": [
+      {
+        "ingredient": "minced-beef-or-lamb",
+        "displayName": "Minced beef or lamb",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "bread-soaked-in-milk",
+        "displayName": "Bread soaked in milk",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "egg-custard-topping",
+        "displayName": "Egg custard topping",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "flaked-almonds",
+        "displayName": "Flaked almonds (some recipes)",
+        "prevalence": "sometimes",
+        "note": ""
+      },
+      {
+        "ingredient": "curry-powder-turmeric-chutney-raisins",
+        "displayName": "Curry powder, turmeric, chutney, raisins",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "bay-leaves",
+        "displayName": "Bay leaves",
+        "prevalence": "always",
+        "note": ""
+      }
+    ],
+    "hiddenIngredients": [
+      {
+        "name": "Bread soaked in milk",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      },
+      {
+        "name": "Almonds in some recipes",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      }
+    ],
+    "declaredAllergens": [
+      {
+        "allergen": "egg",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      },
+      {
+        "allergen": "milk",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      },
+      {
+        "allergen": "wheat",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      },
+      {
+        "allergen": "tree-nut",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      }
+    ],
+    "allergenDeclarationRecorded": true,
+    "originalRecord": {
+      "source": "Lovable prototype, src/data/dishes.ts",
+      "name": "Bobotie",
+      "local": "Bobotie (Afrikaans)",
+      "region": "South Africa",
+      "description": "Spiced minced meat bake with egg topping.",
+      "allergens": [
+        "Egg",
+        "Milk",
+        "Wheat",
+        "Tree nut"
+      ],
+      "hidden": [
+        "Bread soaked in milk",
+        "Almonds in some recipes"
+      ]
+    }
+  },
+  {
+    "slug": "benniseed-soup",
+    "name": "Benniseed Soup",
+    "description": "Sesame seed soup.",
+    "originLabel": "Nigeria",
+    "localNames": [
+      {
+        "text": "Miyan ridi",
+        "language": "ha",
+        "label": "Hausa"
+      },
+      {
+        "text": "Ọbẹ̀ ìṣù (ẹ̀kú)",
+        "language": "yo",
+        "label": "Yoruba"
+      }
+    ],
+    "ingredients": [
+      {
+        "ingredient": "ground-benniseed-sesame",
+        "displayName": "Ground benniseed (sesame)",
+        "prevalence": "always",
+        "note": "The base of the soup."
+      },
+      {
+        "ingredient": "dried-fish",
+        "displayName": "Dried fish",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "dawadawa-fermented-locust-bean",
+        "displayName": "Dawadawa (fermented locust bean)",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "leafy-greens",
+        "displayName": "Leafy greens",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "meat",
+        "displayName": "Meat",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "ground-crayfish",
+        "displayName": "Ground crayfish (some homes)",
+        "prevalence": "sometimes",
+        "note": ""
+      }
+    ],
+    "hiddenIngredients": [
+      {
+        "name": "Dried fish",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      },
+      {
+        "name": "Dawadawa",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      }
+    ],
+    "declaredAllergens": [
+      {
+        "allergen": "sesame",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      },
+      {
+        "allergen": "fish",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      }
+    ],
+    "allergenDeclarationRecorded": true,
+    "originalRecord": {
+      "source": "Lovable prototype, src/data/dishes.ts",
+      "name": "Benniseed Soup",
+      "local": "Miyan ridi (Hausa)",
+      "region": "Nigeria",
+      "description": "Sesame seed soup.",
+      "allergens": [
+        "Sesame",
+        "Fish"
+      ],
+      "hidden": [
+        "Dried fish",
+        "Dawadawa"
+      ]
+    }
+  },
+  {
+    "slug": "meat-pie",
+    "name": "Meat Pie",
+    "description": "Buttery pastry filled with minced meat.",
+    "originLabel": "Nigeria / Ghana",
+    "localNames": [],
+    "ingredients": [
+      {
+        "ingredient": "wheat-flour-pastry",
+        "displayName": "Wheat flour pastry",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "butter-or-margarine",
+        "displayName": "Butter or margarine",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "egg-wash",
+        "displayName": "Egg wash",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "minced-beef-potato-carrot",
+        "displayName": "Minced beef, potato, carrot",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "flour-thickened-filling",
+        "displayName": "Flour-thickened filling",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "seasoning-cubes",
+        "displayName": "Seasoning cubes",
+        "prevalence": "always",
+        "note": ""
+      }
+    ],
+    "hiddenIngredients": [
+      {
+        "name": "Egg wash",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      },
+      {
+        "name": "Butter / margarine",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      }
+    ],
+    "declaredAllergens": [
+      {
+        "allergen": "wheat",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      },
+      {
+        "allergen": "egg",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      },
+      {
+        "allergen": "milk",
+        "level": "contains",
+        "source": "original_listing",
+        "note": ""
+      }
+    ],
+    "allergenDeclarationRecorded": true,
+    "originalRecord": {
+      "source": "Lovable prototype, src/data/dishes.ts",
+      "name": "Meat Pie",
+      "local": "Meat pie",
+      "region": "Nigeria / Ghana",
+      "description": "Buttery pastry filled with minced meat.",
+      "allergens": [
+        "Wheat",
+        "Egg",
+        "Milk"
+      ],
+      "hidden": [
+        "Egg wash",
+        "Butter / margarine"
+      ]
+    }
+  },
+  {
+    "slug": "nyama-choma-with-kachumbari",
+    "name": "Nyama Choma with Kachumbari",
+    "description": "Grilled meat with tomato-onion salad.",
+    "originLabel": "Kenya / Tanzania",
+    "localNames": [
+      {
+        "text": "Nyama choma",
+        "language": "sw",
+        "label": "Swahili"
+      },
+      {
+        "text": "Nyama choma na kachumbari",
+        "language": "sw",
+        "label": "Swahili"
+      }
+    ],
+    "ingredients": [
+      {
+        "ingredient": "grilled-goat-or-beef",
+        "displayName": "Grilled goat or beef",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "salt-lemon",
+        "displayName": "Salt, lemon",
+        "prevalence": "always",
+        "note": ""
+      },
+      {
+        "ingredient": "marinade",
+        "displayName": "Marinade (some vendors)",
+        "prevalence": "sometimes",
+        "note": "May include soy sauce or yoghurt."
+      },
+      {
+        "ingredient": "kachumbari-tomato-onion-chilli-coriander-lime",
+        "displayName": "Kachumbari: tomato, onion, chilli, coriander, lime",
+        "prevalence": "always",
+        "note": ""
+      }
+    ],
+    "hiddenIngredients": [
+      {
+        "name": "Marinades may contain soy sauce or milk",
+        "ingredient": null,
+        "note": "",
+        "source": "original_listing"
+      }
+    ],
+    "declaredAllergens": [],
+    "allergenDeclarationRecorded": true,
+    "originalRecord": {
+      "source": "Lovable prototype, src/data/dishes.ts",
+      "name": "Nyama Choma with Kachumbari",
+      "local": "Nyama choma (Swahili)",
+      "region": "Kenya / Tanzania",
+      "description": "Grilled meat with tomato-onion salad.",
+      "allergens": [],
+      "hidden": [
+        "Marinades may contain soy sauce or milk"
+      ]
+    }
+  }
+]

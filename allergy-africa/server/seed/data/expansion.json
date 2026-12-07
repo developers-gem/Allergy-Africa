@@ -1,0 +1,1246 @@
+{
+  "_about": "Phase 4 additions to the migrated prototype data. Everything here is NOT from the original prototype: geography is mapped from the prototype's region text; variations come from the prototype's 'Watch for' notes; preparation methods, cross-contact notes, cuisines, allergen explanations, ingredient descriptions and articles were drafted during the migration from general knowledge. All of it is seeded unverified or needs_review and must be checked by an expert.",
+  "dishGeography": {
+    "groundnut-soup": {
+      "countries": [
+        "GH"
+      ]
+    },
+    "egusi-soup": {
+      "countries": [
+        "NG"
+      ]
+    },
+    "suya": {
+      "countries": [
+        "NG",
+        "NE"
+      ]
+    },
+    "moi-moi": {
+      "countries": [
+        "NG"
+      ]
+    },
+    "chin-chin": {
+      "regions": [
+        "west"
+      ]
+    },
+    "puff-puff": {
+      "countries": [
+        "GH"
+      ],
+      "regions": [
+        "west",
+        "east"
+      ],
+      "inferred": "The original says only 'Pan-African'. Ghana and West/East Africa were inferred from its local names 'Bofrot (Ghana)' and 'Mandazi (East Africa)'."
+    },
+    "mafe": {
+      "countries": [
+        "SN",
+        "ML"
+      ]
+    },
+    "thieboudienne": {
+      "countries": [
+        "SN"
+      ]
+    },
+    "injera-with-wat": {
+      "countries": [
+        "ET",
+        "ER"
+      ]
+    },
+    "chapati": {
+      "regions": [
+        "east"
+      ]
+    },
+    "kuli-kuli": {
+      "countries": [
+        "NG",
+        "BJ"
+      ]
+    },
+    "ogbono-soup": {
+      "countries": [
+        "NG"
+      ]
+    },
+    "bobotie": {
+      "countries": [
+        "ZA"
+      ]
+    },
+    "benniseed-soup": {
+      "countries": [
+        "NG"
+      ]
+    },
+    "meat-pie": {
+      "countries": [
+        "NG",
+        "GH"
+      ]
+    },
+    "nyama-choma-with-kachumbari": {
+      "countries": [
+        "KE",
+        "TZ"
+      ]
+    }
+  },
+  "cuisines": [
+    {
+      "slug": "west-african",
+      "name": "West African",
+      "regions": [
+        "west"
+      ],
+      "countries": [],
+      "description": "Cooking of the countries from Senegal to Nigeria and Niger: soups and stews eaten with swallows (fufu, eba, pounded yam), rice dishes, grilled meats and fried snacks.",
+      "staples": [
+        "Rice",
+        "Yam",
+        "Cassava (gari, fufu)",
+        "Plantain",
+        "Black-eyed beans",
+        "Groundnuts",
+        "Palm oil"
+      ],
+      "allergenNotes": [
+        {
+          "allergen": "shellfish",
+          "note": "Ground crayfish is a common hidden seasoning across West Africa (soups, stews, moi moi)."
+        },
+        {
+          "allergen": "fish",
+          "note": "Stockfish, dried fish and smoked fish powder hide in many soups."
+        },
+        {
+          "allergen": "peanut",
+          "note": "Groundnut paste thickens soups and stews; groundnut oil is common for frying; yaji (suya spice) contains ground peanuts."
+        }
+      ]
+    },
+    {
+      "slug": "east-african",
+      "name": "East African",
+      "regions": [
+        "east"
+      ],
+      "countries": [],
+      "description": "Cooking of Kenya, Tanzania, Uganda and neighbours: maize and rice staples, grilled meats, Swahili coastal dishes and Indian-influenced flatbreads and snacks.",
+      "staples": [
+        "Maize (ugali)",
+        "Rice (pilau)",
+        "Chapati",
+        "Beans",
+        "Grilled meat (nyama choma)",
+        "Coconut (coast)"
+      ],
+      "allergenNotes": [
+        {
+          "allergen": "milk",
+          "note": "Ghee or milk is used in some chapati, and yoghurt in some marinades."
+        }
+      ]
+    },
+    {
+      "slug": "ethiopian-eritrean",
+      "name": "Ethiopian and Eritrean",
+      "regions": [
+        "east"
+      ],
+      "countries": [
+        "ET",
+        "ER"
+      ],
+      "description": "Cooking of the Horn of Africa built around injera, a fermented flatbread, served with stews (wat) seasoned with berbere and spiced butter.",
+      "staples": [
+        "Teff (injera)",
+        "Lentils and split peas",
+        "Berbere spice",
+        "Niter kibbeh (spiced clarified butter)"
+      ],
+      "allergenNotes": [
+        {
+          "allergen": "milk",
+          "note": "Niter kibbeh (spiced clarified butter) is the cooking fat in many stews; ayib is a fresh cheese."
+        },
+        {
+          "allergen": "wheat",
+          "note": "Injera is sometimes made with wheat or barley blended into the teff."
+        }
+      ]
+    },
+    {
+      "slug": "southern-african",
+      "name": "Southern African",
+      "regions": [
+        "south"
+      ],
+      "countries": [],
+      "description": "Cooking of South Africa and its neighbours, including maize-meal staples, braai (barbecue) and Cape Malay dishes such as bobotie.",
+      "staples": [
+        "Maize meal (pap)",
+        "Braai (grilled meat)",
+        "Cape Malay curries and bakes"
+      ],
+      "allergenNotes": [
+        {
+          "allergen": "tree-nut",
+          "note": "Some bobotie recipes add almonds."
+        }
+      ]
+    }
+  ],
+  "dishCuisines": {
+    "groundnut-soup": [
+      "west-african"
+    ],
+    "egusi-soup": [
+      "west-african"
+    ],
+    "suya": [
+      "west-african"
+    ],
+    "moi-moi": [
+      "west-african"
+    ],
+    "chin-chin": [
+      "west-african"
+    ],
+    "mafe": [
+      "west-african"
+    ],
+    "thieboudienne": [
+      "west-african"
+    ],
+    "kuli-kuli": [
+      "west-african"
+    ],
+    "ogbono-soup": [
+      "west-african"
+    ],
+    "benniseed-soup": [
+      "west-african"
+    ],
+    "meat-pie": [
+      "west-african"
+    ],
+    "puff-puff": [
+      "west-african",
+      "east-african"
+    ],
+    "chapati": [
+      "east-african"
+    ],
+    "nyama-choma-with-kachumbari": [
+      "east-african"
+    ],
+    "injera-with-wat": [
+      "ethiopian-eritrean"
+    ],
+    "bobotie": [
+      "southern-african"
+    ]
+  },
+  "preparationMethods": {
+    "groundnut-soup": [
+      {
+        "method": "simmered",
+        "description": "Groundnut paste is stirred into a tomato-based broth with the meat and simmered until the oil rises to the top.",
+        "source": "editorial_draft"
+      }
+    ],
+    "egusi-soup": [
+      {
+        "method": "simmered",
+        "description": "Ground egusi is cooked in palm oil and stock; leafy greens are added near the end.",
+        "source": "editorial_draft"
+      }
+    ],
+    "suya": [
+      {
+        "method": "grilled",
+        "description": "Thin strips of meat are coated in yaji spice and grilled on skewers over an open flame.",
+        "source": "editorial_draft"
+      }
+    ],
+    "moi-moi": [
+      {
+        "method": "steamed",
+        "description": "A blended bean batter is steamed in leaves, tins or foil.",
+        "source": "editorial_draft"
+      }
+    ],
+    "chin-chin": [
+      {
+        "method": "deep_fried",
+        "description": "A sweetened dough is cut into small pieces and deep-fried until crunchy.",
+        "source": "editorial_draft"
+      }
+    ],
+    "puff-puff": [
+      {
+        "method": "deep_fried",
+        "description": "A yeasted batter is left to rise, then dropped by the spoonful into hot oil.",
+        "source": "editorial_draft"
+      }
+    ],
+    "mafe": [
+      {
+        "method": "stewed",
+        "description": "Meat and vegetables are stewed in a tomato sauce thickened with peanut paste.",
+        "source": "editorial_draft"
+      }
+    ],
+    "thieboudienne": [
+      {
+        "method": "simmered",
+        "description": "Fish (often stuffed with rof) and vegetables are cooked in a tomato sauce; the rice is then cooked in the same broth.",
+        "source": "editorial_draft"
+      }
+    ],
+    "injera-with-wat": [
+      {
+        "method": "fermented",
+        "description": "Injera batter is fermented, then cooked on a large flat griddle.",
+        "source": "editorial_draft"
+      },
+      {
+        "method": "stewed",
+        "description": "Wat is slow-cooked from onions, berbere and spiced butter with lentils or meat.",
+        "source": "editorial_draft"
+      }
+    ],
+    "chapati": [
+      {
+        "method": "pan_fried",
+        "description": "The dough is rolled, coiled for layers, rolled again and cooked on a hot griddle with oil or ghee.",
+        "source": "editorial_draft"
+      }
+    ],
+    "kuli-kuli": [
+      {
+        "method": "deep_fried",
+        "description": "Roasted groundnuts are ground, pressed to remove oil, shaped and fried.",
+        "source": "editorial_draft"
+      }
+    ],
+    "ogbono-soup": [
+      {
+        "method": "simmered",
+        "description": "Ground ogbono is stirred into palm oil and stock, which gives the soup its drawn texture.",
+        "source": "editorial_draft"
+      }
+    ],
+    "bobotie": [
+      {
+        "method": "baked",
+        "description": "Spiced minced meat is baked with an egg and milk custard poured over the top.",
+        "source": "editorial_draft"
+      }
+    ],
+    "benniseed-soup": [
+      {
+        "method": "simmered",
+        "description": "Ground benniseed is cooked into a stock with fish, meat and greens.",
+        "source": "editorial_draft"
+      }
+    ],
+    "meat-pie": [
+      {
+        "method": "baked",
+        "description": "Pastry is filled with minced meat, potato and carrot, brushed with egg and baked.",
+        "source": "editorial_draft"
+      }
+    ],
+    "nyama-choma-with-kachumbari": [
+      {
+        "method": "grilled",
+        "description": "Goat or beef is roasted slowly over charcoal and served with kachumbari, a fresh tomato and onion salad.",
+        "source": "editorial_draft"
+      }
+    ]
+  },
+  "crossContamination": {
+    "suya": [
+      {
+        "note": "Suya grills and the yaji spice are shared between skewers, so meat from the same stand can carry peanut even if it was not spiced.",
+        "allergens": [
+          "peanut"
+        ],
+        "source": "editorial_draft"
+      }
+    ],
+    "puff-puff": [
+      {
+        "note": "Shared frying oil is a cross-contact risk (often groundnut oil).",
+        "allergens": [
+          "peanut"
+        ],
+        "source": "migration_inference"
+      }
+    ],
+    "chin-chin": [
+      {
+        "note": "Snack vendors often fry many foods in the same oil, and groundnut oil is common.",
+        "allergens": [
+          "peanut"
+        ],
+        "source": "editorial_draft"
+      }
+    ],
+    "kuli-kuli": [
+      {
+        "note": "Made and sold alongside other groundnut snacks; equipment is usually shared.",
+        "allergens": [],
+        "source": "editorial_draft"
+      }
+    ],
+    "injera-with-wat": [
+      {
+        "note": "Injera is often served on a shared platter under several stews, so allergens from one stew can reach the others.",
+        "allergens": [],
+        "source": "editorial_draft"
+      }
+    ],
+    "chapati": [
+      {
+        "note": "Griddles may be greased with ghee even when the dough itself has none.",
+        "allergens": [
+          "milk"
+        ],
+        "source": "editorial_draft"
+      }
+    ],
+    "egusi-soup": [
+      {
+        "note": "Soup pots and seasoning mixes are often shared between dishes; ask about crayfish and fish even for a version described as without them.",
+        "allergens": [],
+        "source": "editorial_draft"
+      }
+    ],
+    "ogbono-soup": [
+      {
+        "note": "Soup pots and seasoning mixes are often shared between dishes; ask about crayfish and fish even for a version described as without them.",
+        "allergens": [],
+        "source": "editorial_draft"
+      }
+    ],
+    "nyama-choma-with-kachumbari": [
+      {
+        "note": "Grills may be shared with marinated meats.",
+        "allergens": [],
+        "source": "editorial_draft"
+      }
+    ]
+  },
+  "variations": [
+    {
+      "dish": "puff-puff",
+      "slug": "mandazi",
+      "name": "Mandazi (East Africa)",
+      "description": "The East African version of these fried dough snacks, often made with coconut milk.",
+      "regions": [
+        "east"
+      ],
+      "countries": [],
+      "addedIngredients": [
+        {
+          "ingredient": "coconut-milk-mandazi",
+          "displayName": "Coconut milk",
+          "prevalence": "always",
+          "note": ""
+        }
+      ],
+      "removedIngredients": [],
+      "source": "original_listing",
+      "sourceNote": "Original: local name 'Mandazi (East Africa)' and ingredient 'Coconut milk (mandazi)'."
+    },
+    {
+      "dish": "mafe",
+      "slug": "with-fish",
+      "name": "Mafé with fish sauce or dried fish",
+      "description": "Some homes add fish sauce or dried fish to the stew.",
+      "regions": [],
+      "countries": [],
+      "addedIngredients": [
+        {
+          "ingredient": "fish-sauce-or-dried-fish",
+          "displayName": "Fish sauce or dried fish",
+          "prevalence": "always",
+          "note": ""
+        }
+      ],
+      "removedIngredients": [],
+      "source": "original_listing",
+      "sourceNote": "Original 'Watch for': 'Fish sauce in some versions'."
+    },
+    {
+      "dish": "injera-with-wat",
+      "slug": "wheat-or-barley-injera",
+      "name": "Injera with wheat or barley",
+      "description": "Injera made with wheat or barley flour blended into the teff.",
+      "regions": [],
+      "countries": [],
+      "addedIngredients": [
+        {
+          "ingredient": "wheat-or-barley-blended-in",
+          "displayName": "Wheat or barley flour",
+          "prevalence": "always",
+          "note": ""
+        }
+      ],
+      "removedIngredients": [],
+      "source": "original_listing",
+      "sourceNote": "Original 'Watch for': 'Wheat or barley blended into injera'."
+    },
+    {
+      "dish": "chapati",
+      "slug": "with-milk-or-ghee",
+      "name": "Chapati with milk or ghee",
+      "description": "Some recipes add milk to the dough or cook it with ghee.",
+      "regions": [],
+      "countries": [],
+      "addedIngredients": [
+        {
+          "ingredient": "milk",
+          "displayName": "Milk",
+          "prevalence": "always",
+          "note": ""
+        },
+        {
+          "ingredient": "oil-or-ghee",
+          "displayName": "Ghee",
+          "prevalence": "always",
+          "note": ""
+        }
+      ],
+      "removedIngredients": [],
+      "source": "original_listing",
+      "sourceNote": "Original 'Watch for': 'Ghee or milk in some recipes'."
+    },
+    {
+      "dish": "bobotie",
+      "slug": "with-almonds",
+      "name": "Bobotie with almonds",
+      "description": "Some recipes add flaked almonds.",
+      "regions": [],
+      "countries": [],
+      "addedIngredients": [
+        {
+          "ingredient": "flaked-almonds",
+          "displayName": "Flaked almonds",
+          "prevalence": "always",
+          "note": ""
+        }
+      ],
+      "removedIngredients": [],
+      "source": "original_listing",
+      "sourceNote": "Original 'Watch for': 'Almonds in some recipes'."
+    },
+    {
+      "dish": "nyama-choma-with-kachumbari",
+      "slug": "marinated",
+      "name": "Marinated nyama choma",
+      "description": "Some vendors marinate the meat before grilling.",
+      "regions": [],
+      "countries": [],
+      "addedIngredients": [
+        {
+          "ingredient": "marinade",
+          "displayName": "Marinade (may include soy sauce or yoghurt)",
+          "prevalence": "always",
+          "note": ""
+        }
+      ],
+      "removedIngredients": [],
+      "source": "original_listing",
+      "sourceNote": "Original 'Watch for': 'Marinades may contain soy sauce or milk'."
+    }
+  ],
+  "allergens": {
+    "peanut": {
+      "description": "Peanut (groundnut) is a legume that grows underground; it is not a tree nut. Peanut allergy can cause severe reactions, including anaphylaxis, from small amounts.",
+      "commonSources": [
+        "Groundnut paste in soups and stews (groundnut soup, mafé)",
+        "Yaji (suya spice)",
+        "Kuli-kuli",
+        "Groundnut oil used for frying"
+      ],
+      "labelTerms": [
+        "peanut",
+        "groundnut",
+        "arachis oil",
+        "monkey nut"
+      ],
+      "crossReactivity": "Some people with peanut allergy also react to tree nuts or to other legumes such as lupin; many do not. Ask an allergist which foods you need to avoid."
+    },
+    "tree-nut": {
+      "description": "Tree nuts include almonds, cashews, hazelnuts, walnuts, pistachios and others. People allergic to one tree nut are often advised to avoid others.",
+      "commonSources": [
+        "Almonds in some bobotie recipes",
+        "Cashews in snacks"
+      ],
+      "labelTerms": [
+        "almond",
+        "cashew",
+        "hazelnut",
+        "walnut",
+        "pistachio",
+        "pecan",
+        "macadamia",
+        "brazil nut"
+      ],
+      "crossReactivity": "Coconut and tiger nut are not tree nuts botanically, but check with an allergist before eating them; shared processing can cause cross-contact."
+    },
+    "fish": {
+      "description": "Fish allergy is usually lifelong. Fish allergens survive drying, smoking, fermenting and long cooking.",
+      "commonSources": [
+        "Stockfish and dried fish in soups",
+        "Smoked fish (koobi, herring)",
+        "Guedj (fermented fish)",
+        "Fish sauce",
+        "Sardines in some moi moi"
+      ],
+      "labelTerms": [
+        "fish",
+        "stockfish",
+        "anchovy",
+        "fish sauce",
+        "fish stock"
+      ],
+      "crossReactivity": "Fish and shellfish are different allergies, but they are often sold and prepared side by side."
+    },
+    "shellfish": {
+      "description": "In this guide, shellfish covers crustaceans (crayfish, shrimp, prawns, crab) and molluscs (periwinkles, snails, sea snails). Many food regulators list these as two separate allergens.",
+      "commonSources": [
+        "Ground crayfish as a seasoning in soups, stews and moi moi",
+        "Periwinkle (isam) in soups",
+        "Yeet (fermented sea snail) in thieboudienne"
+      ],
+      "labelTerms": [
+        "crayfish",
+        "shrimp",
+        "prawn",
+        "crab",
+        "lobster",
+        "periwinkle",
+        "snail",
+        "crustacean",
+        "mollusc"
+      ],
+      "crossReactivity": "Reactions to crustaceans and to molluscs can happen separately or together. Ask an allergist which you need to avoid."
+    },
+    "egg": {
+      "description": "Egg allergy is common in young children, and many outgrow it. Both the white and the yolk can cause reactions, cooked or raw.",
+      "commonSources": [
+        "Boiled eggs inside moi moi",
+        "Eggs in chin chin and some puff-puff",
+        "Egg wash on meat pies",
+        "Egg custard on bobotie",
+        "Hard-boiled eggs in doro wat"
+      ],
+      "labelTerms": [
+        "egg",
+        "albumin",
+        "egg wash",
+        "mayonnaise"
+      ],
+      "crossReactivity": ""
+    },
+    "milk": {
+      "description": "Milk allergy is an immune reaction to milk proteins. It is different from lactose intolerance. Butter, ghee and cheese can still contain milk protein.",
+      "commonSources": [
+        "Niter kibbeh (spiced butter) in Ethiopian and Eritrean stews",
+        "Ghee in some chapati",
+        "Butter and evaporated milk in chin chin",
+        "Wara and nunu",
+        "Ayib (fresh cheese)"
+      ],
+      "labelTerms": [
+        "milk",
+        "butter",
+        "ghee",
+        "cheese",
+        "whey",
+        "casein",
+        "yoghurt",
+        "cream"
+      ],
+      "crossReactivity": "Goat's and sheep's milk usually cause the same reactions as cow's milk."
+    },
+    "wheat": {
+      "description": "Wheat allergy is an immune reaction to wheat proteins. It is not the same as coeliac disease, although both mean avoiding wheat.",
+      "commonSources": [
+        "Flour in chin chin, puff-puff, meat pies and chapati",
+        "Wheat or barley blended into some injera",
+        "Some seasoning cubes"
+      ],
+      "labelTerms": [
+        "wheat",
+        "flour",
+        "semolina",
+        "durum",
+        "spelt",
+        "bulgur"
+      ],
+      "crossReactivity": "Some people with wheat allergy also react to barley or rye."
+    },
+    "soy": {
+      "description": "Soy (soya) is a legume used as a protein, an oil and a flavouring.",
+      "commonSources": [
+        "Some seasoning and bouillon cubes",
+        "Soy-based substitutes for dawadawa or iru",
+        "Soy sauce in some marinades"
+      ],
+      "labelTerms": [
+        "soy",
+        "soya",
+        "soybean",
+        "hydrolysed vegetable protein (may be soy)",
+        "soy lecithin"
+      ],
+      "crossReactivity": ""
+    },
+    "sesame": {
+      "description": "Sesame (benniseed) seeds and oil can cause severe reactions. More and more countries require sesame to be declared on food labels.",
+      "commonSources": [
+        "Ground benniseed in benniseed soup",
+        "Sesame snacks",
+        "Tahini-based dips"
+      ],
+      "labelTerms": [
+        "sesame",
+        "benniseed",
+        "tahini",
+        "simsim",
+        "gingelly"
+      ],
+      "crossReactivity": ""
+    }
+  },
+  "ingredientCategories": {
+    "wheat-flour": "grain_flour",
+    "teff-flour-injera": "grain_flour",
+    "wheat-or-barley-blended-in": "grain_flour",
+    "wheat-flour-pastry": "grain_flour",
+    "broken-rice": "grain_flour",
+    "flour-thickened-filling": "grain_flour",
+    "peeled-black-eyed-beans": "legume",
+    "lentils-chicken-or-beef": "legume",
+    "roasted-groundnut-paste": "nut_seed",
+    "ground-egusi-melon-seeds": "nut_seed",
+    "peanut-butter-or-paste": "nut_seed",
+    "roasted-groundnuts-pressed": "nut_seed",
+    "ground-ogbono-wild-mango-seed": "nut_seed",
+    "flaked-almonds": "nut_seed",
+    "ground-benniseed-sesame": "nut_seed",
+    "smoked-fish-koobi-or-herring": "fish",
+    "stockfish-okporoko": "fish",
+    "dried-or-smoked-fish": "fish",
+    "corned-beef-or-sardines": "fish",
+    "fish-sauce-or-dried-fish": "fish",
+    "whole-fish-thiof": "fish",
+    "guedj-fermented-dried-fish": "fish",
+    "stockfish-and-dried-fish": "fish",
+    "dried-fish": "fish",
+    "ground-crayfish": "shellfish",
+    "yeet-fermented-sea-snail": "shellfish",
+    "periwinkle-isam": "shellfish",
+    "goat-meat-or-chicken": "meat",
+    "thin-sliced-beef-or-chicken": "meat",
+    "lamb-beef-or-chicken": "meat",
+    "assorted-meat": "meat",
+    "minced-beef-or-lamb": "meat",
+    "meat": "meat",
+    "grilled-goat-or-beef": "meat",
+    "minced-beef-potato-carrot": "meat",
+    "boiled-eggs": "egg",
+    "eggs": "egg",
+    "hard-boiled-eggs-doro-wat": "egg",
+    "egg-wash": "egg",
+    "butter-or-margarine": "dairy",
+    "evaporated-or-powdered-milk": "dairy",
+    "niter-kibbeh-spiced-clarified-butter": "dairy",
+    "ayib-fresh-cheese": "dairy",
+    "milk": "dairy",
+    "tomatoes-onion-pepper": "vegetable",
+    "bitter-leaf-ugu-or-spinach": "vegetable",
+    "red-bell-pepper-onion-scotch-bonnet": "vegetable",
+    "sweet-potato-cabbage-carrot": "vegetable",
+    "tomato-paste-onion": "vegetable",
+    "tomato-paste-cabbage-carrot-cassava-aubergine": "vegetable",
+    "leafy-greens": "vegetable",
+    "ugu-or-okra": "vegetable",
+    "kachumbari-tomato-onion-chilli-coriander-lime": "vegetable",
+    "ginger-garlic": "spice_herb",
+    "yaji-spice": "spice_herb",
+    "ginger-chilli-garlic-onion-powder": "spice_herb",
+    "sugar-nutmeg": "spice_herb",
+    "nutmeg": "spice_herb",
+    "berbere-spice": "spice_herb",
+    "ginger-chilli-salt": "spice_herb",
+    "curry-powder-turmeric-chutney-raisins": "spice_herb",
+    "bay-leaves": "spice_herb",
+    "rof-stuffing-parsley-garlic-chilli": "spice_herb",
+    "salt-lemon": "spice_herb",
+    "seasoning-cubes": "seasoning",
+    "marinade": "seasoning",
+    "water-salt-sugar": "seasoning",
+    "yeast-sugar-water": "seasoning",
+    "palm-oil": "oil_fat",
+    "groundnut-oil": "oil_fat",
+    "palm-or-vegetable-oil": "oil_fat",
+    "vegetable-or-groundnut-oil-for-frying": "oil_fat",
+    "groundnut-or-vegetable-oil": "oil_fat",
+    "oil-or-ghee": "oil_fat",
+    "groundnut-oil-for-frying": "oil_fat",
+    "iru-ogiri-fermented-locust-bean-or-seeds": "fermented",
+    "dawadawa-fermented-locust-bean": "fermented",
+    "egg-or-milk": "composite",
+    "bread-soaked-in-milk": "composite",
+    "egg-custard-topping": "composite",
+    "coconut-milk-mandazi": "composite"
+  },
+  "ingredientDetails": {
+    "ground-crayfish": {
+      "description": "Dried crayfish or shrimp ground into a powder and used as a seasoning.",
+      "commonUses": [
+        "Egusi, ogbono and other soups",
+        "Moi moi",
+        "Stews"
+      ],
+      "crossContactWarnings": [
+        "Shared grinders and mortars in markets can carry crayfish into other ground spices."
+      ]
+    },
+    "seasoning-cubes": {
+      "description": "Stock or bouillon cubes used in many savoury dishes. Ingredients differ between brands.",
+      "commonUses": [
+        "Soups",
+        "Stews",
+        "Rice dishes",
+        "Marinades"
+      ]
+    },
+    "yaji-spice": {
+      "description": "The spice blend used for suya, based on ground roasted peanuts (kuli-kuli) with chilli, ginger and other spices.",
+      "commonUses": [
+        "Suya",
+        "Sprinkled on grilled meat and salads"
+      ],
+      "crossContactWarnings": [
+        "Even a light dusting carries peanut."
+      ]
+    },
+    "ground-egusi-melon-seeds": {
+      "description": "Ground seeds of a type of melon, used to thicken soup. Not a peanut or a tree nut.",
+      "commonUses": [
+        "Egusi soup"
+      ]
+    },
+    "ground-ogbono-wild-mango-seed": {
+      "description": "Ground seed of the African bush mango, which gives soup a thick, drawn texture.",
+      "commonUses": [
+        "Ogbono soup"
+      ]
+    },
+    "groundnut-oil": {
+      "description": "Oil pressed from peanuts, widely used for frying.",
+      "commonUses": [
+        "Frying meat, snacks and doughs"
+      ],
+      "crossContactWarnings": [
+        "Frying oil is often reused for several foods."
+      ]
+    },
+    "niter-kibbeh-spiced-clarified-butter": {
+      "description": "Ethiopian and Eritrean spiced clarified butter, the cooking fat in many stews.",
+      "commonUses": [
+        "Wat (stews)",
+        "Kitfo"
+      ]
+    },
+    "peeled-black-eyed-beans": {
+      "description": "Black-eyed beans (cowpeas) are a legume, soaked and peeled before blending.",
+      "commonUses": [
+        "Moi moi",
+        "Akara (bean fritters)"
+      ],
+      "extraAllergens": [
+        {
+          "allergen": "peanut",
+          "relation": "cross_reactive",
+          "note": "Original note: a legume; cross-reactive in some peanut-allergic people. This is not the same as containing peanut."
+        }
+      ]
+    }
+  },
+  "articles": [
+    {
+      "slug": "hidden-allergens-in-west-african-soups",
+      "title": "Hidden allergens in West African soups and stews",
+      "category": "hidden_allergens",
+      "summary": "Crayfish, stockfish, groundnut and seasoning cubes give many soups their flavour, and often go unmentioned. Here is what to ask about.",
+      "allergens": [
+        "shellfish",
+        "fish",
+        "peanut",
+        "soy",
+        "wheat"
+      ],
+      "dishes": [
+        "egusi-soup",
+        "ogbono-soup",
+        "groundnut-soup",
+        "benniseed-soup",
+        "moi-moi"
+      ],
+      "ingredients": [
+        "ground-crayfish",
+        "stockfish-okporoko",
+        "seasoning-cubes",
+        "yaji-spice"
+      ],
+      "body": "Many West African soups get their depth from ingredients that are not in the dish's name. If you have a food allergy, these are the ones to ask about.\n\n## Crayfish (shellfish)\n\nGround crayfish is a common seasoning in egusi, ogbono and other soups, in stews and in moi moi. It is often added by habit, so a cook may not think to mention it. Ask directly: *\"Is there crayfish in this?\"*\n\n## Stockfish, dried and smoked fish\n\nStockfish (okporoko), dried fish and smoked fish such as koobi or herring flavour many soups. Fish allergens survive drying, smoking and long cooking.\n\n## Groundnut\n\nGroundnut (peanut) paste thickens groundnut soup and mafé. Groundnut oil is common for frying, and yaji (suya spice) is made with ground peanuts.\n\n## Seasoning cubes\n\nMost savoury dishes use seasoning or bouillon cubes. Some brands contain soy or wheat, so check the label or ask which brand was used.\n\n## What to do\n\n- Ask about each of these **by name**. \"Does it have allergens?\" is easy to answer \"no\" by mistake.\n- Recipes differ between cooks, families and regions. A dish that was fine once may not be the next time.\n- Carry any medication your doctor has prescribed.\n\nThis article is educational. It is not medical advice."
+    },
+    {
+      "slug": "asking-about-allergens-when-eating-out",
+      "title": "Asking about allergens when eating out",
+      "category": "eating_out",
+      "summary": "How to ask a cook or vendor about your allergy, and why \"no allergens found\" never means a dish is safe.",
+      "allergens": [],
+      "dishes": [],
+      "ingredients": [],
+      "body": "Street food, bukas and family kitchens rarely have ingredient labels. The cook is your best source of information, so it helps to ask well.\n\n## Before you order\n\n- Say what you are allergic to in the cook's language if you can. Our [language hub](/languages) has short phrases for this; check them with a native speaker.\n- Name the specific ingredients to avoid, such as crayfish, groundnut or ghee, not just \"allergens\".\n- Ask about shared oil, grills, pots and grinders as well as the recipe.\n\n## Reading our dish pages\n\nOur dish pages list what is commonly in each dish and common variations. They cannot tell you what is in the plate in front of you. **If we list no allergens for a dish, that only means we have not recorded any. It does not mean the dish is safe.**\n\n## If you react\n\nFollow the plan your doctor gave you and use prescribed medication. Get emergency help for any sign of a severe reaction.\n\nThis article is educational. It is not medical advice."
+    }
+  ],
+  "languageHub": {
+    "_about": "Phase 6. Countries are mapped from each language's and dialect's original region text in languages.json (nothing added beyond it). Alternate names (exonyms such as Ibo, Kiswahili) were added from general knowledge and need review. New phrases are English source text only: they have NO translations until a translator adds them, and none were invented.",
+    "languages": {
+      "en": {
+        "countries": [],
+        "alternateNames": []
+      },
+      "yo": {
+        "countries": [
+          "NG",
+          "BJ",
+          "TG"
+        ],
+        "alternateNames": [
+          "Yorùbá"
+        ]
+      },
+      "ha": {
+        "countries": [
+          "NG",
+          "NE",
+          "GH",
+          "TD"
+        ],
+        "alternateNames": []
+      },
+      "ig": {
+        "countries": [
+          "NG"
+        ],
+        "alternateNames": [
+          "Ibo"
+        ]
+      },
+      "sw": {
+        "countries": [
+          "KE",
+          "TZ",
+          "UG",
+          "CD",
+          "MZ"
+        ],
+        "alternateNames": [
+          "Kiswahili"
+        ]
+      },
+      "tw": {
+        "countries": [
+          "GH",
+          "CI"
+        ],
+        "alternateNames": [
+          "Akan",
+          "Asante Twi"
+        ]
+      },
+      "am": {
+        "countries": [
+          "ET"
+        ],
+        "alternateNames": [
+          "Amarigna"
+        ]
+      },
+      "wo": {
+        "countries": [
+          "SN",
+          "GM",
+          "MR"
+        ],
+        "alternateNames": []
+      },
+      "zu": {
+        "countries": [
+          "ZA",
+          "SZ"
+        ],
+        "alternateNames": [
+          "isiZulu"
+        ]
+      }
+    },
+    "dialects": {
+      "yo": {
+        "Ọ̀yọ́": [
+          "NG"
+        ],
+        "Ìjẹ̀bú": [
+          "NG"
+        ],
+        "Ẹ̀gbá": [
+          "NG"
+        ],
+        "Èkìtì": [
+          "NG"
+        ],
+        "Ìjẹ̀ṣà": [
+          "NG"
+        ],
+        "Ọ̀wọ̀": [
+          "NG"
+        ]
+      },
+      "ha": {
+        "Kano": [
+          "NG"
+        ],
+        "Sokoto": [
+          "NG"
+        ],
+        "Katsina": [
+          "NG"
+        ],
+        "Zaria": [
+          "NG"
+        ],
+        "Arewa": [
+          "NG"
+        ]
+      },
+      "ig": {
+        "Owerri": [
+          "NG"
+        ],
+        "Onitsha": [
+          "NG"
+        ],
+        "Enugu": [
+          "NG"
+        ],
+        "Nsukka": [
+          "NG"
+        ],
+        "Ngwa": [
+          "NG"
+        ],
+        "Afikpo": [
+          "NG"
+        ]
+      },
+      "sw": {
+        "Kiunguja": [
+          "TZ"
+        ],
+        "Kimvita": [
+          "KE"
+        ],
+        "Kiamu": [
+          "KE"
+        ],
+        "Congo Swahili": [
+          "CD"
+        ]
+      },
+      "tw": {
+        "Asante": [
+          "GH"
+        ],
+        "Akuapem": [
+          "GH"
+        ],
+        "Fante": [
+          "GH"
+        ]
+      },
+      "am": {
+        "Gondar": [
+          "ET"
+        ],
+        "Gojjam": [
+          "ET"
+        ],
+        "Shewa": [
+          "ET"
+        ],
+        "Wollo": [
+          "ET"
+        ]
+      },
+      "wo": {
+        "Dakar urban": [
+          "SN"
+        ],
+        "Cayor": [
+          "SN"
+        ],
+        "Baol": [
+          "SN"
+        ],
+        "Gambian Wolof": [
+          "GM"
+        ]
+      },
+      "zu": {
+        "Standard": [
+          "ZA"
+        ],
+        "Qwabe": [
+          "ZA"
+        ],
+        "Cele": [
+          "ZA"
+        ]
+      }
+    },
+    "phraseAllergens": {
+      "peanut": [
+        "peanut"
+      ],
+      "noCrayfish": [
+        "shellfish",
+        "fish"
+      ],
+      "whatsInside": [],
+      "emergency": []
+    },
+    "phrases": [
+      {
+        "key": "shellfish",
+        "english": "I am allergic to shellfish, including crayfish and prawns.",
+        "category": "declare",
+        "allergens": [
+          "shellfish"
+        ],
+        "order": 10,
+        "context": "Crayfish here means the small dried shrimp ground into many West African soups."
+      },
+      {
+        "key": "fish",
+        "english": "I am allergic to fish, including dried, smoked and stockfish.",
+        "category": "declare",
+        "allergens": [
+          "fish"
+        ],
+        "order": 11,
+        "context": ""
+      },
+      {
+        "key": "milk",
+        "english": "I am allergic to milk and anything made from milk.",
+        "category": "declare",
+        "allergens": [
+          "milk"
+        ],
+        "order": 12,
+        "context": "Includes butter, ghee, yoghurt and cheese."
+      },
+      {
+        "key": "egg",
+        "english": "I am allergic to eggs.",
+        "category": "declare",
+        "allergens": [
+          "egg"
+        ],
+        "order": 13,
+        "context": ""
+      },
+      {
+        "key": "sesame",
+        "english": "I am allergic to sesame (beniseed).",
+        "category": "declare",
+        "allergens": [
+          "sesame"
+        ],
+        "order": 14,
+        "context": "Beniseed is the West African English name for sesame."
+      },
+      {
+        "key": "wheat",
+        "english": "I cannot eat wheat.",
+        "category": "declare",
+        "allergens": [
+          "wheat"
+        ],
+        "order": 15,
+        "context": ""
+      },
+      {
+        "key": "noGroundnut",
+        "english": "Please do not add groundnut, groundnut oil or yaji.",
+        "category": "request",
+        "allergens": [
+          "peanut"
+        ],
+        "order": 20,
+        "context": "Yaji is the spice mix used on suya; it usually contains ground peanut."
+      },
+      {
+        "key": "cleanPot",
+        "english": "Please cook my food in a clean pot with clean utensils.",
+        "category": "request",
+        "allergens": [],
+        "order": 21,
+        "context": ""
+      },
+      {
+        "key": "askSeasoning",
+        "english": "Which seasoning cubes or spice mixes did you use?",
+        "category": "ask",
+        "allergens": [],
+        "order": 30,
+        "context": ""
+      },
+      {
+        "key": "askOil",
+        "english": "Is this oil also used to fry fish or other foods?",
+        "category": "ask",
+        "allergens": [],
+        "order": 31,
+        "context": ""
+      },
+      {
+        "key": "emergencyInjector",
+        "english": "I am having an allergic reaction. Please help me use my adrenaline pen.",
+        "category": "emergency",
+        "allergens": [],
+        "order": 40,
+        "context": "Adrenaline pen = epinephrine auto-injector."
+      }
+    ]
+  }
+}

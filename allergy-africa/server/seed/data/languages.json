@@ -1,0 +1,189 @@
+[
+  {
+    "code": "en",
+    "name": "English",
+    "nativeName": "English",
+    "family": "Indo-European · Germanic",
+    "regions": "Pan-African lingua franca",
+    "dialects": [],
+    "script": "Latn",
+    "flags": {
+      "hub": false,
+      "aiAnswers": true
+    },
+    "aiPromptHint": "",
+    "order": 0,
+    "verified": true
+  },
+  {
+    "code": "yo",
+    "name": "Yoruba",
+    "nativeName": "Èdè Yorùbá",
+    "family": "Niger-Congo · Volta-Niger",
+    "regions": "SW Nigeria, Benin, Togo",
+    "dialects": [
+      "Ọ̀yọ́",
+      "Ìjẹ̀bú",
+      "Ẹ̀gbá",
+      "Èkìtì",
+      "Ìjẹ̀ṣà",
+      "Ọ̀wọ̀"
+    ],
+    "script": "Latn",
+    "flags": {
+      "hub": true,
+      "aiAnswers": true
+    },
+    "aiPromptHint": "",
+    "order": 1,
+    "verified": false
+  },
+  {
+    "code": "ha",
+    "name": "Hausa",
+    "nativeName": "Harshen Hausa",
+    "family": "Afro-Asiatic · Chadic",
+    "regions": "N Nigeria, Niger, Ghana, Chad",
+    "dialects": [
+      "Kano",
+      "Sokoto",
+      "Katsina",
+      "Zaria",
+      "Arewa"
+    ],
+    "script": "Latn",
+    "flags": {
+      "hub": true,
+      "aiAnswers": true
+    },
+    "aiPromptHint": "",
+    "order": 2,
+    "verified": false
+  },
+  {
+    "code": "ig",
+    "name": "Igbo",
+    "nativeName": "Asụsụ Igbo",
+    "family": "Niger-Congo · Volta-Niger",
+    "regions": "SE Nigeria",
+    "dialects": [
+      "Owerri",
+      "Onitsha",
+      "Enugu",
+      "Nsukka",
+      "Ngwa",
+      "Afikpo"
+    ],
+    "script": "Latn",
+    "flags": {
+      "hub": true,
+      "aiAnswers": true
+    },
+    "aiPromptHint": "",
+    "order": 3,
+    "verified": false
+  },
+  {
+    "code": "sw",
+    "name": "Swahili",
+    "nativeName": "Kiswahili",
+    "family": "Niger-Congo · Bantu",
+    "regions": "Kenya, Tanzania, Uganda, DRC, Mozambique",
+    "dialects": [
+      "Kiunguja",
+      "Kimvita",
+      "Kiamu",
+      "Congo Swahili"
+    ],
+    "script": "Latn",
+    "flags": {
+      "hub": true,
+      "aiAnswers": true
+    },
+    "aiPromptHint": "",
+    "order": 4,
+    "verified": false
+  },
+  {
+    "code": "tw",
+    "name": "Twi (Akan)",
+    "nativeName": "Twi",
+    "family": "Niger-Congo · Kwa",
+    "regions": "Ghana, Côte d'Ivoire",
+    "dialects": [
+      "Asante",
+      "Akuapem",
+      "Fante"
+    ],
+    "script": "Latn",
+    "flags": {
+      "hub": true,
+      "aiAnswers": true
+    },
+    "aiPromptHint": "",
+    "order": 5,
+    "verified": false
+  },
+  {
+    "code": "am",
+    "name": "Amharic",
+    "nativeName": "አማርኛ",
+    "family": "Afro-Asiatic · Semitic",
+    "regions": "Ethiopia",
+    "dialects": [
+      "Gondar",
+      "Gojjam",
+      "Shewa",
+      "Wollo"
+    ],
+    "script": "Ethi",
+    "flags": {
+      "hub": true,
+      "aiAnswers": true
+    },
+    "aiPromptHint": "use Geʽez script",
+    "order": 6,
+    "verified": false
+  },
+  {
+    "code": "wo",
+    "name": "Wolof",
+    "nativeName": "Wolof",
+    "family": "Niger-Congo · Atlantic",
+    "regions": "Senegal, Gambia, Mauritania",
+    "dialects": [
+      "Dakar urban",
+      "Cayor",
+      "Baol",
+      "Gambian Wolof"
+    ],
+    "script": "Latn",
+    "flags": {
+      "hub": true,
+      "aiAnswers": false
+    },
+    "aiPromptHint": "",
+    "order": 7,
+    "verified": false
+  },
+  {
+    "code": "zu",
+    "name": "Zulu",
+    "nativeName": "isiZulu",
+    "family": "Niger-Congo · Bantu",
+    "regions": "South Africa, Eswatini",
+    "dialects": [
+      "Standard",
+      "Qwabe",
+      "Cele"
+    ],
+    "script": "Latn",
+    "flags": {
+      "hub": true,
+      "aiAnswers": false
+    },
+    "aiPromptHint": "",
+    "order": 8,
+    "verified": false
+  }
+]

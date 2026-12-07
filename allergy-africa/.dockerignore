@@ -1,0 +1,16 @@
+**/node_modules
+**/.env
+**/.env.*
+!**/.env.example
+.git
+legacy
+client/dist
+server/.local-mongo
+server/uploads
+backups
+**/*.ndjson.gz
+*.log
+qa-report.json
+prod-smoke-report.json
+docs
+scripts

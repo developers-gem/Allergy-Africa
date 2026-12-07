@@ -1,0 +1,261 @@
+[
+  {
+    "ingredient": "stockfish-okporoko",
+    "term": "okporoko",
+    "normalized": "okporoko",
+    "kind": "local_name",
+    "language": "ig"
+  },
+  {
+    "ingredient": "stockfish-okporoko",
+    "term": "stockfish",
+    "normalized": "stockfish",
+    "kind": "regional_term",
+    "language": null
+  },
+  {
+    "ingredient": "stockfish-and-dried-fish",
+    "term": "stockfish",
+    "normalized": "stockfish",
+    "kind": "regional_term",
+    "language": null
+  },
+  {
+    "ingredient": "stockfish-and-dried-fish",
+    "term": "okporoko",
+    "normalized": "okporoko",
+    "kind": "local_name",
+    "language": "ig"
+  },
+  {
+    "ingredient": "periwinkle-isam",
+    "term": "isam",
+    "normalized": "isam",
+    "kind": "local_name",
+    "language": null
+  },
+  {
+    "ingredient": "periwinkle-isam",
+    "term": "periwinkle",
+    "normalized": "periwinkle",
+    "kind": "regional_term",
+    "language": null
+  },
+  {
+    "ingredient": "iru-ogiri-fermented-locust-bean-or-seeds",
+    "term": "iru",
+    "normalized": "iru",
+    "kind": "local_name",
+    "language": "yo"
+  },
+  {
+    "ingredient": "iru-ogiri-fermented-locust-bean-or-seeds",
+    "term": "ogiri",
+    "normalized": "ogiri",
+    "kind": "local_name",
+    "language": "ig"
+  },
+  {
+    "ingredient": "yaji-spice",
+    "term": "yaji",
+    "normalized": "yaji",
+    "kind": "local_name",
+    "language": "ha"
+  },
+  {
+    "ingredient": "yaji-spice",
+    "term": "suya spice",
+    "normalized": "suya spice",
+    "kind": "regional_term",
+    "language": null
+  },
+  {
+    "ingredient": "niter-kibbeh-spiced-clarified-butter",
+    "term": "niter kibbeh",
+    "normalized": "niter kibbeh",
+    "kind": "local_name",
+    "language": "am"
+  },
+  {
+    "ingredient": "niter-kibbeh-spiced-clarified-butter",
+    "term": "kibbeh",
+    "normalized": "kibbeh",
+    "kind": "alternative_spelling",
+    "language": null
+  },
+  {
+    "ingredient": "ayib-fresh-cheese",
+    "term": "ayib",
+    "normalized": "ayib",
+    "kind": "local_name",
+    "language": "am"
+  },
+  {
+    "ingredient": "guedj-fermented-dried-fish",
+    "term": "guedj",
+    "normalized": "guedj",
+    "kind": "local_name",
+    "language": "wo"
+  },
+  {
+    "ingredient": "yeet-fermented-sea-snail",
+    "term": "yeet",
+    "normalized": "yeet",
+    "kind": "local_name",
+    "language": "wo"
+  },
+  {
+    "ingredient": "dawadawa-fermented-locust-bean",
+    "term": "dawadawa",
+    "normalized": "dawadawa",
+    "kind": "local_name",
+    "language": "ha"
+  },
+  {
+    "ingredient": "ground-benniseed-sesame",
+    "term": "benniseed",
+    "normalized": "benniseed",
+    "kind": "regional_term",
+    "language": null
+  },
+  {
+    "ingredient": "ground-benniseed-sesame",
+    "term": "sesame",
+    "normalized": "sesame",
+    "kind": "regional_term",
+    "language": null
+  },
+  {
+    "ingredient": "ground-benniseed-sesame",
+    "term": "ridi",
+    "normalized": "ridi",
+    "kind": "local_name",
+    "language": "ha"
+  },
+  {
+    "ingredient": "ground-egusi-melon-seeds",
+    "term": "egusi",
+    "normalized": "egusi",
+    "kind": "local_name",
+    "language": null
+  },
+  {
+    "ingredient": "ground-egusi-melon-seeds",
+    "term": "egwusi",
+    "normalized": "egwusi",
+    "kind": "alternative_spelling",
+    "language": "ig"
+  },
+  {
+    "ingredient": "ground-ogbono-wild-mango-seed",
+    "term": "ogbono",
+    "normalized": "ogbono",
+    "kind": "local_name",
+    "language": null
+  },
+  {
+    "ingredient": "ground-crayfish",
+    "term": "crayfish",
+    "normalized": "crayfish",
+    "kind": "regional_term",
+    "language": null
+  },
+  {
+    "ingredient": "smoked-fish-koobi-or-herring",
+    "term": "koobi",
+    "normalized": "koobi",
+    "kind": "local_name",
+    "language": "tw"
+  },
+  {
+    "ingredient": "smoked-fish-koobi-or-herring",
+    "term": "smoked fish",
+    "normalized": "smoked fish",
+    "kind": "regional_term",
+    "language": null
+  },
+  {
+    "ingredient": "teff-flour-injera",
+    "term": "teff",
+    "normalized": "teff",
+    "kind": "local_name",
+    "language": null
+  },
+  {
+    "ingredient": "berbere-spice",
+    "term": "berbere",
+    "normalized": "berbere",
+    "kind": "local_name",
+    "language": "am"
+  },
+  {
+    "ingredient": "roasted-groundnut-paste",
+    "term": "groundnut paste",
+    "normalized": "groundnut paste",
+    "kind": "regional_term",
+    "language": null
+  },
+  {
+    "ingredient": "peanut-butter-or-paste",
+    "term": "peanut butter",
+    "normalized": "peanut butter",
+    "kind": "regional_term",
+    "language": null
+  },
+  {
+    "ingredient": "seasoning-cubes",
+    "term": "maggi",
+    "normalized": "maggi",
+    "kind": "trade_name",
+    "language": null
+  },
+  {
+    "ingredient": "seasoning-cubes",
+    "term": "bouillon cube",
+    "normalized": "bouillon cube",
+    "kind": "regional_term",
+    "language": null
+  },
+  {
+    "ingredient": "seasoning-cubes",
+    "term": "stock cube",
+    "normalized": "stock cube",
+    "kind": "regional_term",
+    "language": null
+  },
+  {
+    "ingredient": "seasoning-cubes",
+    "term": "seasoning cube",
+    "normalized": "seasoning cube",
+    "kind": "regional_term",
+    "language": null
+  },
+  {
+    "ingredient": "bitter-leaf-ugu-or-spinach",
+    "term": "ugu",
+    "normalized": "ugu",
+    "kind": "local_name",
+    "language": "ig"
+  },
+  {
+    "ingredient": "bitter-leaf-ugu-or-spinach",
+    "term": "bitter leaf",
+    "normalized": "bitter leaf",
+    "kind": "regional_term",
+    "language": null
+  },
+  {
+    "ingredient": "roasted-groundnuts-pressed",
+    "term": "kuli-kuli",
+    "normalized": "kuli-kuli",
+    "kind": "local_name",
+    "language": "ha"
+  },
+  {
+    "ingredient": "roasted-groundnuts-pressed",
+    "term": "kulikuli",
+    "normalized": "kulikuli",
+    "kind": "alternative_spelling",
+    "language": "ha"
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "name": "@allergy-africa/server",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "seed": "node scripts/seed.js",
+    "extract:legacy": "node --experimental-strip-types --no-warnings scripts/extract-legacy-data.js",
+    "db:local": "node scripts/local-mongo.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint .",
+    "set-role": "node scripts/set-role.js",
+    "ai:eval": "node scripts/ai-eval.js",
+    "preflight": "node scripts/preflight.js",
+    "db:indexes": "node scripts/db-indexes.js",
+    "db:backup": "node scripts/db-backup.js",
+    "db:restore": "node scripts/db-restore.js",
+    "openapi:export": "node scripts/export-openapi.js"
+  },
+  "dependencies": {
+    "@sentry/node": "^11.23.0",
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.0",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.3",
+    "pino": "^9.9.0",
+    "pino-http": "^10.5.0",
+    "sharp": "^0.35.6",
+    "swagger-ui-express": "^5.0.1",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.35.0",
+    "eslint": "^9.35.0",
+    "globals": "^16.3.0",
+    "mongodb-memory-server": "^10.2.0",
+    "supertest": "^7.1.4",
+    "vitest": "^5.1.2"
+  }
+}

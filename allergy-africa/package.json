@@ -1,0 +1,32 @@
+{
+  "name": "allergy-africa",
+  "private": true,
+  "version": "0.2.0",
+  "description": "Allergy Africa: African food allergy education and ingredient identification platform",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c green,cyan \"npm run dev -w server\" \"npm run dev -w client\"",
+    "dev:server": "npm run dev -w server",
+    "dev:client": "npm run dev -w client",
+    "db:local": "npm run db:local -w server",
+    "seed": "npm run seed -w server",
+    "build": "npm run build -w client",
+    "start": "npm run start -w server",
+    "test": "npm run test -w server && npm run test -w client",
+    "lint": "npm run lint -w server && npm run lint -w client",
+    "test:e2e": "node scripts/e2e-smoke.mjs",
+    "test:qa": "node scripts/qa-audit.mjs",
+    "test:prod-smoke": "node scripts/prod-smoke.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "concurrently": "^9.2.0",
+    "smtp-server": "^3.21.9"
+  }
+}

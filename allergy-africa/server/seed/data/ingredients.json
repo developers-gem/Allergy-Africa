@@ -1,0 +1,970 @@
+[
+  {
+    "slug": "roasted-groundnut-paste",
+    "name": "Roasted groundnut paste",
+    "allergens": [
+      {
+        "allergen": "peanut",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Groundnut Soup: \"Roasted groundnut paste\""
+    ]
+  },
+  {
+    "slug": "goat-meat-or-chicken",
+    "name": "Goat meat or chicken",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Groundnut Soup: \"Goat meat or chicken\""
+    ]
+  },
+  {
+    "slug": "smoked-fish-koobi-or-herring",
+    "name": "Smoked fish (koobi or herring)",
+    "allergens": [
+      {
+        "allergen": "fish",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Groundnut Soup: \"Smoked fish (koobi or herring)\""
+    ]
+  },
+  {
+    "slug": "tomatoes-onion-pepper",
+    "name": "Tomatoes, onion, pepper",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Groundnut Soup: \"Tomatoes, onion, pepper\""
+    ]
+  },
+  {
+    "slug": "seasoning-cubes",
+    "name": "Seasoning cubes",
+    "allergens": [
+      {
+        "allergen": "soy",
+        "relation": "may_contain"
+      },
+      {
+        "allergen": "wheat",
+        "relation": "may_contain"
+      }
+    ],
+    "labelWarning": "Some brands contain soy or wheat — check the label.",
+    "sources": [
+      "Groundnut Soup: \"Seasoning cubes\"",
+      "Egusi Soup: \"Seasoning cubes\"",
+      "Suya: \"Seasoning cubes\"",
+      "Moi Moi: \"Seasoning cubes\"",
+      "Mafé: \"Maggi / seasoning cubes\"",
+      "Thieboudienne: \"Seasoning cubes\"",
+      "Ogbono Soup: \"Seasoning cubes\"",
+      "Meat Pie: \"Seasoning cubes\""
+    ]
+  },
+  {
+    "slug": "ginger-garlic",
+    "name": "Ginger, garlic",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Groundnut Soup: \"Ginger, garlic\""
+    ]
+  },
+  {
+    "slug": "ground-egusi-melon-seeds",
+    "name": "Ground egusi (melon seeds)",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Egusi Soup: \"Ground egusi (melon seeds)\""
+    ]
+  },
+  {
+    "slug": "palm-oil",
+    "name": "Palm oil",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Egusi Soup: \"Palm oil\"",
+      "Ogbono Soup: \"Palm oil\""
+    ]
+  },
+  {
+    "slug": "ground-crayfish",
+    "name": "Ground crayfish",
+    "allergens": [
+      {
+        "allergen": "shellfish",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Egusi Soup: \"Ground crayfish\"",
+      "Moi Moi: \"Ground crayfish\"",
+      "Ogbono Soup: \"Ground crayfish\"",
+      "Benniseed Soup: \"Ground crayfish (some homes)\""
+    ]
+  },
+  {
+    "slug": "stockfish-okporoko",
+    "name": "Stockfish (okporoko)",
+    "allergens": [
+      {
+        "allergen": "fish",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Egusi Soup: \"Stockfish (okporoko)\""
+    ]
+  },
+  {
+    "slug": "dried-or-smoked-fish",
+    "name": "Dried or smoked fish",
+    "allergens": [
+      {
+        "allergen": "fish",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Egusi Soup: \"Dried or smoked fish\""
+    ]
+  },
+  {
+    "slug": "iru-ogiri-fermented-locust-bean-or-seeds",
+    "name": "Iru / ogiri (fermented locust bean or seeds)",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Egusi Soup: \"Iru / ogiri (fermented locust bean or seeds)\""
+    ]
+  },
+  {
+    "slug": "bitter-leaf-ugu-or-spinach",
+    "name": "Bitter leaf, ugu or spinach",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Egusi Soup: \"Bitter leaf, ugu or spinach\""
+    ]
+  },
+  {
+    "slug": "thin-sliced-beef-or-chicken",
+    "name": "Thin-sliced beef or chicken",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Suya: \"Thin-sliced beef or chicken\""
+    ]
+  },
+  {
+    "slug": "yaji-spice",
+    "name": "Yaji spice",
+    "allergens": [
+      {
+        "allergen": "peanut",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Suya: \"Yaji spice\""
+    ]
+  },
+  {
+    "slug": "groundnut-oil",
+    "name": "Groundnut oil",
+    "allergens": [
+      {
+        "allergen": "peanut",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Suya: \"Groundnut oil\""
+    ]
+  },
+  {
+    "slug": "ginger-chilli-garlic-onion-powder",
+    "name": "Ginger, chilli, garlic, onion powder",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Suya: \"Ginger, chilli, garlic, onion powder\""
+    ]
+  },
+  {
+    "slug": "peeled-black-eyed-beans",
+    "name": "Peeled black-eyed beans",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Moi Moi: \"Peeled black-eyed beans\""
+    ]
+  },
+  {
+    "slug": "red-bell-pepper-onion-scotch-bonnet",
+    "name": "Red bell pepper, onion, scotch bonnet",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Moi Moi: \"Red bell pepper, onion, scotch bonnet\""
+    ]
+  },
+  {
+    "slug": "palm-or-vegetable-oil",
+    "name": "Palm or vegetable oil",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Moi Moi: \"Palm or vegetable oil\""
+    ]
+  },
+  {
+    "slug": "boiled-eggs",
+    "name": "Boiled eggs",
+    "allergens": [
+      {
+        "allergen": "egg",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Moi Moi: \"Boiled eggs\""
+    ]
+  },
+  {
+    "slug": "corned-beef-or-sardines",
+    "name": "Corned beef or sardines",
+    "allergens": [
+      {
+        "allergen": "fish",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Moi Moi: \"Corned beef or sardines\""
+    ]
+  },
+  {
+    "slug": "wheat-flour",
+    "name": "Wheat flour",
+    "allergens": [
+      {
+        "allergen": "wheat",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Chin Chin: \"Wheat flour\"",
+      "Puff-Puff: \"Wheat flour\"",
+      "Chapati: \"Wheat flour\""
+    ]
+  },
+  {
+    "slug": "eggs",
+    "name": "Eggs",
+    "allergens": [
+      {
+        "allergen": "egg",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Chin Chin: \"Eggs\""
+    ]
+  },
+  {
+    "slug": "butter-or-margarine",
+    "name": "Butter or margarine",
+    "allergens": [
+      {
+        "allergen": "milk",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Chin Chin: \"Butter or margarine\"",
+      "Meat Pie: \"Butter or margarine\""
+    ]
+  },
+  {
+    "slug": "evaporated-or-powdered-milk",
+    "name": "Evaporated or powdered milk",
+    "allergens": [
+      {
+        "allergen": "milk",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Chin Chin: \"Evaporated or powdered milk\""
+    ]
+  },
+  {
+    "slug": "sugar-nutmeg",
+    "name": "Sugar, nutmeg",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Chin Chin: \"Sugar, nutmeg\""
+    ]
+  },
+  {
+    "slug": "vegetable-or-groundnut-oil-for-frying",
+    "name": "Vegetable or groundnut oil for frying",
+    "allergens": [
+      {
+        "allergen": "peanut",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Chin Chin: \"Vegetable or groundnut oil for frying\""
+    ]
+  },
+  {
+    "slug": "yeast-sugar-water",
+    "name": "Yeast, sugar, water",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Puff-Puff: \"Yeast, sugar, water\""
+    ]
+  },
+  {
+    "slug": "nutmeg",
+    "name": "Nutmeg",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Puff-Puff: \"Nutmeg\""
+    ]
+  },
+  {
+    "slug": "egg-or-milk",
+    "name": "Egg or milk",
+    "allergens": [
+      {
+        "allergen": "egg",
+        "relation": "contains"
+      },
+      {
+        "allergen": "milk",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Puff-Puff: \"Egg or milk (some recipes)\""
+    ]
+  },
+  {
+    "slug": "coconut-milk-mandazi",
+    "name": "Coconut milk (mandazi)",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Puff-Puff: \"Coconut milk (mandazi)\""
+    ]
+  },
+  {
+    "slug": "groundnut-or-vegetable-oil",
+    "name": "Groundnut or vegetable oil",
+    "allergens": [
+      {
+        "allergen": "peanut",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Puff-Puff: \"Groundnut or vegetable oil\""
+    ]
+  },
+  {
+    "slug": "peanut-butter-or-paste",
+    "name": "Peanut butter or paste",
+    "allergens": [
+      {
+        "allergen": "peanut",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Mafé: \"Peanut butter or paste\""
+    ]
+  },
+  {
+    "slug": "lamb-beef-or-chicken",
+    "name": "Lamb, beef or chicken",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Mafé: \"Lamb, beef or chicken\""
+    ]
+  },
+  {
+    "slug": "tomato-paste-onion",
+    "name": "Tomato paste, onion",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Mafé: \"Tomato paste, onion\""
+    ]
+  },
+  {
+    "slug": "sweet-potato-cabbage-carrot",
+    "name": "Sweet potato, cabbage, carrot",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Mafé: \"Sweet potato, cabbage, carrot\""
+    ]
+  },
+  {
+    "slug": "fish-sauce-or-dried-fish",
+    "name": "Fish sauce or dried fish",
+    "allergens": [
+      {
+        "allergen": "fish",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Mafé: \"Fish sauce or dried fish (some homes)\""
+    ]
+  },
+  {
+    "slug": "broken-rice",
+    "name": "Broken rice",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Thieboudienne: \"Broken rice\""
+    ]
+  },
+  {
+    "slug": "whole-fish-thiof",
+    "name": "Whole fish (thiof)",
+    "allergens": [
+      {
+        "allergen": "fish",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Thieboudienne: \"Whole fish (thiof)\""
+    ]
+  },
+  {
+    "slug": "guedj-fermented-dried-fish",
+    "name": "Guedj (fermented dried fish)",
+    "allergens": [
+      {
+        "allergen": "fish",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Thieboudienne: \"Guedj (fermented dried fish)\""
+    ]
+  },
+  {
+    "slug": "yeet-fermented-sea-snail",
+    "name": "Yeet (fermented sea snail)",
+    "allergens": [
+      {
+        "allergen": "shellfish",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Thieboudienne: \"Yeet (fermented sea snail)\""
+    ]
+  },
+  {
+    "slug": "rof-stuffing-parsley-garlic-chilli",
+    "name": "Rof stuffing: parsley, garlic, chilli",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Thieboudienne: \"Rof stuffing: parsley, garlic, chilli\""
+    ]
+  },
+  {
+    "slug": "tomato-paste-cabbage-carrot-cassava-aubergine",
+    "name": "Tomato paste, cabbage, carrot, cassava, aubergine",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Thieboudienne: \"Tomato paste, cabbage, carrot, cassava, aubergine\""
+    ]
+  },
+  {
+    "slug": "teff-flour-injera",
+    "name": "Teff flour (injera)",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Injera with Wat: \"Teff flour (injera)\""
+    ]
+  },
+  {
+    "slug": "wheat-or-barley-blended-in",
+    "name": "Wheat or barley blended in",
+    "allergens": [
+      {
+        "allergen": "wheat",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Injera with Wat: \"Wheat or barley blended in\""
+    ]
+  },
+  {
+    "slug": "niter-kibbeh-spiced-clarified-butter",
+    "name": "Niter kibbeh (spiced clarified butter)",
+    "allergens": [
+      {
+        "allergen": "milk",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Injera with Wat: \"Niter kibbeh (spiced clarified butter)\""
+    ]
+  },
+  {
+    "slug": "berbere-spice",
+    "name": "Berbere spice",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Injera with Wat: \"Berbere spice\""
+    ]
+  },
+  {
+    "slug": "hard-boiled-eggs-doro-wat",
+    "name": "Hard-boiled eggs (doro wat)",
+    "allergens": [
+      {
+        "allergen": "egg",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Injera with Wat: \"Hard-boiled eggs (doro wat)\""
+    ]
+  },
+  {
+    "slug": "ayib-fresh-cheese",
+    "name": "Ayib (fresh cheese)",
+    "allergens": [
+      {
+        "allergen": "milk",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Injera with Wat: \"Ayib (fresh cheese)\""
+    ]
+  },
+  {
+    "slug": "lentils-chicken-or-beef",
+    "name": "Lentils, chicken or beef",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Injera with Wat: \"Lentils, chicken or beef\""
+    ]
+  },
+  {
+    "slug": "water-salt-sugar",
+    "name": "Water, salt, sugar",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Chapati: \"Water, salt, sugar\""
+    ]
+  },
+  {
+    "slug": "oil-or-ghee",
+    "name": "Oil or ghee",
+    "allergens": [
+      {
+        "allergen": "milk",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Chapati: \"Oil or ghee\""
+    ]
+  },
+  {
+    "slug": "milk",
+    "name": "Milk",
+    "allergens": [
+      {
+        "allergen": "milk",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Chapati: \"Milk (some recipes)\""
+    ]
+  },
+  {
+    "slug": "roasted-groundnuts-pressed",
+    "name": "Roasted groundnuts, pressed",
+    "allergens": [
+      {
+        "allergen": "peanut",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Kuli-Kuli: \"Roasted groundnuts, pressed\""
+    ]
+  },
+  {
+    "slug": "ginger-chilli-salt",
+    "name": "Ginger, chilli, salt",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Kuli-Kuli: \"Ginger, chilli, salt\""
+    ]
+  },
+  {
+    "slug": "groundnut-oil-for-frying",
+    "name": "Groundnut oil for frying",
+    "allergens": [
+      {
+        "allergen": "peanut",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Kuli-Kuli: \"Groundnut oil for frying\""
+    ]
+  },
+  {
+    "slug": "ground-ogbono-wild-mango-seed",
+    "name": "Ground ogbono (wild mango seed)",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Ogbono Soup: \"Ground ogbono (wild mango seed)\""
+    ]
+  },
+  {
+    "slug": "periwinkle-isam",
+    "name": "Periwinkle (isam)",
+    "allergens": [
+      {
+        "allergen": "shellfish",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Ogbono Soup: \"Periwinkle (isam)\""
+    ]
+  },
+  {
+    "slug": "stockfish-and-dried-fish",
+    "name": "Stockfish and dried fish",
+    "allergens": [
+      {
+        "allergen": "fish",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Ogbono Soup: \"Stockfish and dried fish\""
+    ]
+  },
+  {
+    "slug": "assorted-meat",
+    "name": "Assorted meat",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Ogbono Soup: \"Assorted meat\""
+    ]
+  },
+  {
+    "slug": "ugu-or-okra",
+    "name": "Ugu or okra",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Ogbono Soup: \"Ugu or okra\""
+    ]
+  },
+  {
+    "slug": "minced-beef-or-lamb",
+    "name": "Minced beef or lamb",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Bobotie: \"Minced beef or lamb\""
+    ]
+  },
+  {
+    "slug": "bread-soaked-in-milk",
+    "name": "Bread soaked in milk",
+    "allergens": [
+      {
+        "allergen": "wheat",
+        "relation": "contains"
+      },
+      {
+        "allergen": "milk",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Bobotie: \"Bread soaked in milk\""
+    ]
+  },
+  {
+    "slug": "egg-custard-topping",
+    "name": "Egg custard topping",
+    "allergens": [
+      {
+        "allergen": "egg",
+        "relation": "contains"
+      },
+      {
+        "allergen": "milk",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Bobotie: \"Egg custard topping\""
+    ]
+  },
+  {
+    "slug": "flaked-almonds",
+    "name": "Flaked almonds",
+    "allergens": [
+      {
+        "allergen": "tree-nut",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Bobotie: \"Flaked almonds (some recipes)\""
+    ]
+  },
+  {
+    "slug": "curry-powder-turmeric-chutney-raisins",
+    "name": "Curry powder, turmeric, chutney, raisins",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Bobotie: \"Curry powder, turmeric, chutney, raisins\""
+    ]
+  },
+  {
+    "slug": "bay-leaves",
+    "name": "Bay leaves",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Bobotie: \"Bay leaves\""
+    ]
+  },
+  {
+    "slug": "ground-benniseed-sesame",
+    "name": "Ground benniseed (sesame)",
+    "allergens": [
+      {
+        "allergen": "sesame",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Benniseed Soup: \"Ground benniseed (sesame)\""
+    ]
+  },
+  {
+    "slug": "dried-fish",
+    "name": "Dried fish",
+    "allergens": [
+      {
+        "allergen": "fish",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Benniseed Soup: \"Dried fish\""
+    ]
+  },
+  {
+    "slug": "dawadawa-fermented-locust-bean",
+    "name": "Dawadawa (fermented locust bean)",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Benniseed Soup: \"Dawadawa (fermented locust bean)\""
+    ]
+  },
+  {
+    "slug": "leafy-greens",
+    "name": "Leafy greens",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Benniseed Soup: \"Leafy greens\""
+    ]
+  },
+  {
+    "slug": "meat",
+    "name": "Meat",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Benniseed Soup: \"Meat\""
+    ]
+  },
+  {
+    "slug": "wheat-flour-pastry",
+    "name": "Wheat flour pastry",
+    "allergens": [
+      {
+        "allergen": "wheat",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Meat Pie: \"Wheat flour pastry\""
+    ]
+  },
+  {
+    "slug": "egg-wash",
+    "name": "Egg wash",
+    "allergens": [
+      {
+        "allergen": "egg",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Meat Pie: \"Egg wash\""
+    ]
+  },
+  {
+    "slug": "minced-beef-potato-carrot",
+    "name": "Minced beef, potato, carrot",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Meat Pie: \"Minced beef, potato, carrot\""
+    ]
+  },
+  {
+    "slug": "flour-thickened-filling",
+    "name": "Flour-thickened filling",
+    "allergens": [
+      {
+        "allergen": "wheat",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Meat Pie: \"Flour-thickened filling\""
+    ]
+  },
+  {
+    "slug": "grilled-goat-or-beef",
+    "name": "Grilled goat or beef",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Nyama Choma with Kachumbari: \"Grilled goat or beef\""
+    ]
+  },
+  {
+    "slug": "salt-lemon",
+    "name": "Salt, lemon",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Nyama Choma with Kachumbari: \"Salt, lemon\""
+    ]
+  },
+  {
+    "slug": "marinade",
+    "name": "Marinade",
+    "allergens": [
+      {
+        "allergen": "soy",
+        "relation": "contains"
+      },
+      {
+        "allergen": "milk",
+        "relation": "contains"
+      }
+    ],
+    "labelWarning": "",
+    "sources": [
+      "Nyama Choma with Kachumbari: \"Marinade (some vendors)\""
+    ]
+  },
+  {
+    "slug": "kachumbari-tomato-onion-chilli-coriander-lime",
+    "name": "Kachumbari: tomato, onion, chilli, coriander, lime",
+    "allergens": [],
+    "labelWarning": "",
+    "sources": [
+      "Nyama Choma with Kachumbari: \"Kachumbari: tomato, onion, chilli, coriander, lime\""
+    ]
+  }
+]

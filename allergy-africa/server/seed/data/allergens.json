@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "peanut",
+    "name": "Peanut",
+    "whereItHides": "Groundnut — in soups, stews, kuli-kuli, suya spice (yaji).",
+    "order": 0
+  },
+  {
+    "slug": "tree-nut",
+    "name": "Tree nut",
+    "whereItHides": "Cashew, tiger nut is NOT a nut (a tuber), but cross-contact happens.",
+    "order": 1
+  },
+  {
+    "slug": "fish",
+    "name": "Fish",
+    "whereItHides": "Stockfish, dried fish, smoked fish powder hide in many soups.",
+    "order": 2
+  },
+  {
+    "slug": "shellfish",
+    "name": "Shellfish",
+    "whereItHides": "Crayfish powder is a common hidden seasoning across West Africa.",
+    "order": 3
+  },
+  {
+    "slug": "egg",
+    "name": "Egg",
+    "whereItHides": "Common in puff-puff, chin chin, meat pies and moi moi.",
+    "order": 4
+  },
+  {
+    "slug": "milk",
+    "name": "Milk",
+    "whereItHides": "Wara, nunu, ghee (niter kibbeh) and condensed milk in snacks.",
+    "order": 5
+  },
+  {
+    "slug": "wheat",
+    "name": "Wheat",
+    "whereItHides": "Chin chin, meat pie, chapati, injera blends sometimes include wheat.",
+    "order": 6
+  },
+  {
+    "slug": "soy",
+    "name": "Soy",
+    "whereItHides": "Soy dawadawa substitutes and bouillon cubes may contain soy.",
+    "order": 7
+  },
+  {
+    "slug": "sesame",
+    "name": "Sesame",
+    "whereItHides": "Benniseed (ìṣù / ridi) in soups, snacks and tahini-based dips.",
+    "order": 8
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1794800172148,
+      "tag": "0000_create_vendor_directory",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1794800536311,
+      "tag": "0001_create_community_qa",
+      "breakpoints": true
+    }
+  ]
+}

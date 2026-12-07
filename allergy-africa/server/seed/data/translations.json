@@ -1,0 +1,242 @@
+[
+  {
+    "entityType": "phrase",
+    "key": "peanut",
+    "language": "yo",
+    "text": "Mo ní àìlera sí ẹ̀pà.",
+    "backTranslation": "I am allergic to groundnut.",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "noCrayfish",
+    "language": "yo",
+    "text": "Ẹ jọ̀wọ́, ẹ má fi edé tàbí ẹja sí i.",
+    "backTranslation": "",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "whatsInside",
+    "language": "yo",
+    "text": "Kí ló wà nínú oúnjẹ yìí?",
+    "backTranslation": "",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "emergency",
+    "language": "yo",
+    "text": "Ẹ ràn mí lọ́wọ́ — ẹ pe dókítà.",
+    "backTranslation": "",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "peanut",
+    "language": "ha",
+    "text": "Ina da rashin lafiya ga gyaɗa.",
+    "backTranslation": "I am allergic to groundnut.",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "noCrayfish",
+    "language": "ha",
+    "text": "Don Allah kada ka saka jatan lande ko kifi.",
+    "backTranslation": "",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "whatsInside",
+    "language": "ha",
+    "text": "Me ke cikin wannan abinci?",
+    "backTranslation": "",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "emergency",
+    "language": "ha",
+    "text": "Ina bukatar taimako — a kira likita.",
+    "backTranslation": "",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "peanut",
+    "language": "ig",
+    "text": "Ahụ m anaghị anabata ahụekere.",
+    "backTranslation": "My body does not accept groundnut.",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "noCrayfish",
+    "language": "ig",
+    "text": "Biko etinyela oporo ma ọ bụ azụ.",
+    "backTranslation": "",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "whatsInside",
+    "language": "ig",
+    "text": "Gịnị dị n'ime nri a?",
+    "backTranslation": "",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "emergency",
+    "language": "ig",
+    "text": "Achọrọ m enyemaka — kpọọ dọkịta.",
+    "backTranslation": "",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "peanut",
+    "language": "sw",
+    "text": "Nina mzio wa karanga.",
+    "backTranslation": "I am allergic to peanuts.",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "noCrayfish",
+    "language": "sw",
+    "text": "Tafadhali usiweke kamba wala samaki.",
+    "backTranslation": "",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "whatsInside",
+    "language": "sw",
+    "text": "Chakula hiki kina viungo gani?",
+    "backTranslation": "",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "emergency",
+    "language": "sw",
+    "text": "Nahitaji msaada — mwite daktari.",
+    "backTranslation": "",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "peanut",
+    "language": "tw",
+    "text": "Nkate nye me.",
+    "backTranslation": "Groundnut does not agree with me.",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "noCrayfish",
+    "language": "tw",
+    "text": "Mesrɛ wo, mfa nsɛsɛ anaa nam nngu mu.",
+    "backTranslation": "",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "whatsInside",
+    "language": "tw",
+    "text": "Dɛn na ɛwɔ aduane yi mu?",
+    "backTranslation": "",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "emergency",
+    "language": "tw",
+    "text": "Mehia mmoa — frɛ dɔkota.",
+    "backTranslation": "",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "peanut",
+    "language": "am",
+    "text": "ኦቾሎኒ አለርጂ አለብኝ።",
+    "backTranslation": "I have a peanut allergy.",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "noCrayfish",
+    "language": "am",
+    "text": "እባክዎ ዓሣ አይጨምሩ።",
+    "backTranslation": "",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "whatsInside",
+    "language": "am",
+    "text": "ይህ ምግብ ምን ይዟል?",
+    "backTranslation": "",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "emergency",
+    "language": "am",
+    "text": "እርዳታ እፈልጋለሁ — ሐኪም ይጥሩ።",
+    "backTranslation": "",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "peanut",
+    "language": "wo",
+    "text": "Gerte dafay feebarloo.",
+    "backTranslation": "",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "whatsInside",
+    "language": "wo",
+    "text": "Lan moo nekk ci lekk bii?",
+    "backTranslation": "",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "emergency",
+    "language": "wo",
+    "text": "Dama soxla ndimbal — wooteel doktoor.",
+    "backTranslation": "",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "peanut",
+    "language": "zu",
+    "text": "Ngingezwani namantongomane.",
+    "backTranslation": "",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "whatsInside",
+    "language": "zu",
+    "text": "Yini ekulokhu kudla?",
+    "backTranslation": "",
+    "status": "community"
+  },
+  {
+    "entityType": "phrase",
+    "key": "emergency",
+    "language": "zu",
+    "text": "Ngidinga usizo — biza udokotela.",
+    "backTranslation": "",
+    "status": "community"
+  }
+]
