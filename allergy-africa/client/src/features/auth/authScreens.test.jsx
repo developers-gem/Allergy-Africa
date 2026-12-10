@@ -10,10 +10,19 @@ import { anonymous, authState } from "@/test/mockAuth.js";
 import { AuthForm } from "./AuthForm.jsx";
 import { ResetPasswordPage } from "./ResetPasswordPage.jsx";
 import { VerifyEmailPage } from "./VerifyEmailPage.jsx";
+import { DeleteUserPage } from "./DeleteUserPage.jsx";
 
 vi.mock("@/context/AuthContext.jsx", () => ({ useAuth: () => authState.current }));
 vi.mock("@/components/layout/PageHeader.jsx", () => ({ PageHeader: ({ title }) => <h1>{title}</h1> }));
-vi.mock("@/api/services.js", () => ({ authApi: { verifyEmail: vi.fn(), confirmEmailChange: vi.fn(), resetPassword: vi.fn() } }));
+vi.mock("@/api/services.js", () => ({
+  authApi: {
+    verifyEmail: vi.fn(),
+    confirmEmailChange: vi.fn(),
+    resetPassword: vi.fn(),
+    deleteUser: vi.fn(),
+    confirmDeleteUser: vi.fn(),
+  },
+}));
 
 function renderRoute(element, path = "/") {
   window.history.replaceState(null, "", path);
@@ -101,5 +110,35 @@ describe("auth screens", () => {
   it("handles a reset link without a token", () => {
     renderRoute(<ResetPasswordPage />, "/reset-password");
     expect(screen.getByRole("alert")).toHaveTextContent("incomplete");
+  });
+
+  it("shows a warning dialog before deleting a user by registered email", async () => {
+    authApi.deleteUser.mockResolvedValue({ deleted: false, message: "Confirmation link sent." });
+    renderRoute(<DeleteUserPage />, "/delete-user");
+
+    await userEvent.click(screen.getByRole("button", { name: "Delete user" }));
+    expect(screen.getByText("Enter a valid registered email address")).toBeInTheDocument();
+    expect(screen.queryByRole("alertdialog")).not.toBeInTheDocument();
+
+    await userEvent.type(screen.getByLabelText("Registered email address"), "ada@example.com");
+    await userEvent.click(screen.getByRole("button", { name: "Delete user" }));
+
+    const dialog = await screen.findByRole("alertdialog");
+    expect(dialog).toHaveTextContent(/Warning: Permanently delete this user\?/);
+    expect(dialog).toHaveTextContent(/ada@example\.com/);
+    expect(authApi.deleteUser).not.toHaveBeenCalled();
+
+    await userEvent.click(screen.getByRole("button", { name: "Confirm delete" }));
+    expect(authApi.deleteUser).toHaveBeenCalledWith("ada@example.com");
+    expect(await screen.findByRole("status")).toHaveTextContent("Confirmation link sent.");
+  });
+
+  it("confirms permanent deletion when opened with a deletion token", async () => {
+    authApi.confirmDeleteUser.mockResolvedValue({ deleted: true, message: "Account deleted." });
+    renderRoute(<DeleteUserPage />, "/delete-user?token=abcdefghijklmnopqrstuvwxyz");
+    expect(await screen.findByRole("alert")).toHaveTextContent(/Warning:/);
+    await userEvent.click(screen.getByRole("button", { name: "Confirm permanent deletion" }));
+    expect(authApi.confirmDeleteUser).toHaveBeenCalledWith("abcdefghijklmnopqrstuvwxyz");
+    expect(await screen.findByRole("status")).toHaveTextContent("Account deleted.");
   });
 });

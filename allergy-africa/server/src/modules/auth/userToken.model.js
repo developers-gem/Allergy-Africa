@@ -4,6 +4,7 @@ export const TOKEN_PURPOSES = Object.freeze({
   VERIFY_EMAIL: "verify_email",
   RESET_PASSWORD: "reset_password",
   CHANGE_EMAIL: "change_email",
+  DELETE_ACCOUNT: "delete_account",
 });
 
 /** Single-use tokens sent by email. Only the SHA-256 hash is stored. */

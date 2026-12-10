@@ -79,6 +79,21 @@ export function accountDeactivatedMessage({ to, name }) {
   };
 }
 
+export function deleteAccountMessage({ to, name, url, minutes }) {
+  return {
+    to,
+    subject: "Confirm permanent account deletion",
+    ...layout({
+      heading: `Hi ${name}`,
+      paragraphs: [
+        "Someone (hopefully you) requested permanent deletion of your Allergy Africa account and personal data.",
+        `This link expires in ${minutes} minutes and can be used once. If you didn't ask for this, ignore this email: your account will not change.`,
+      ],
+      action: { label: "Confirm account deletion", url },
+    }),
+  };
+}
+
 export function accountInviteMessage({ to, name, url, hours, invitedBy, roleLabel }) {
   return {
     to,

@@ -357,3 +357,29 @@ describe("logging", () => {
   });
 });
 
+describe("self-service user deletion", () => {
+  it("deletes immediately when signed in with the matching email and rejects another email", async () => {
+    const u = await registerUser(app);
+    await request(app).post("/api/v1/auth/delete-user").set(auth(u.token)).send({ email: "other@example.com" }).expect(400);
+    expect((await User.findById(u.id).lean()).status).toBe("active");
+
+    const res = await request(app).post("/api/v1/auth/delete-user").set(auth(u.token)).send({ email: u.email }).expect(200);
+    expect(res.body.data.deleted).toBe(true);
+    expect((await User.findById(u.id).lean()).status).toBe("deleted");
+    await request(app).get("/api/v1/auth/me").set(auth(u.token)).expect(401);
+  });
+
+  it("emails a single-use confirmation link when signed out and deletes on confirmation", async () => {
+    const u = await registerUser(app);
+    const res = await request(app).post("/api/v1/auth/delete-user").send({ email: u.email }).expect(202);
+    expect(res.body.data.deleted).toBe(false);
+    await flushEmails();
+    const token = tokenFromEmail(app, u.email, "/delete-user");
+
+    const confirmed = await request(app).post("/api/v1/auth/confirm-delete-user").send({ token }).expect(200);
+    expect(confirmed.body.data.deleted).toBe(true);
+    expect((await User.findById(u.id).lean()).status).toBe("deleted");
+    await request(app).post("/api/v1/auth/confirm-delete-user").send({ token }).expect(400);
+  });
+});
+

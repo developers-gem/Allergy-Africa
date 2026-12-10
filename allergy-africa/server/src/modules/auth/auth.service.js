@@ -1,9 +1,11 @@
+import { randomBytes } from "node:crypto";
 import { requireOpen } from "../platform/settings.service.js";
 import bcrypt from "bcrypt";
 import { ApiError } from "../../lib/ApiError.js";
 import { audit } from "../audit/audit.model.js";
 import { sendInBackground } from "../../services/email/mailer.js";
-import { passwordChangedMessage, resetPasswordMessage, verifyEmailMessage } from "../../services/email/templates.js";
+import { deleteAccountMessage, passwordChangedMessage, resetPasswordMessage, verifyEmailMessage } from "../../services/email/templates.js";
+import { eraseUserAccount } from "../users/eraseUser.js";
 import { User } from "../users/user.model.js";
 import { RefreshToken } from "./refreshToken.model.js";
 import { Session } from "./session.model.js";
@@ -16,6 +18,7 @@ export const LOCK_MINUTES = 15;
 export const MAX_SESSIONS_PER_USER = 10;
 export const VERIFY_EMAIL_HOURS = 24;
 export const RESET_PASSWORD_MINUTES = 60;
+export const DELETE_ACCOUNT_MINUTES = 60;
 
 // Compared against when the email is unknown, so response timing does not reveal account existence.
 let dummyHash;
@@ -250,4 +253,60 @@ export async function resetPassword({ token, password }, meta, ctx) {
   await revokeAllSessions(user._id, "password_reset");
   sendInBackground(ctx.mailer, passwordChangedMessage({ to: user.email, name: user.displayName }), ctx.logger);
   await audit("auth.password_reset", { actor: user._id, target: user._id, ip: meta.ip }, ctx.logger);
+}
+
+const ownVendorConflict = (n) =>
+  `You own ${n} business listing${n === 1 ? "" : "s"}. Remove or reassign ${n === 1 ? "it" : "them"} in your vendor dashboard first.`;
+
+/**
+ * Self-service account deletion:
+ * - Signed-in owner entering their own email deletes immediately.
+ * - Unauthenticated callers receive a single-use email confirmation link (never revealing account existence).
+ */
+export async function deleteUserAccount({ email, actor }, meta, ctx) {
+  if (actor) {
+    if (email !== actor.email) {
+      throw ApiError.validation([{ location: "body", path: "email", message: "Enter the email address of your signed-in account" }]);
+    }
+    const { analyses } = await eraseUserAccount(actor, {
+      reason: "Deleted by the account owner",
+      sessionReason: "deleted_by_user",
+      passwordHash: await hashPassword(randomBytes(32).toString("base64url")),
+      revokeAllSessions,
+      vendorConflictMessage: ownVendorConflict,
+      ctx,
+    });
+    await audit("user.deleted_self", { actor: actor._id, target: actor._id, ip: meta.ip, details: { aiChecksDeleted: analyses } }, ctx.logger);
+    return { deleted: true, message: "Your account and personal data have been permanently deleted." };
+  }
+
+  const user = await User.findOne({ email, status: { $in: ["active", "deactivated"] } }).lean();
+  if (user) {
+    const token = await createUserToken(user._id, TOKEN_PURPOSES.DELETE_ACCOUNT, DELETE_ACCOUNT_MINUTES * 60_000);
+    sendInBackground(
+      ctx.mailer,
+      deleteAccountMessage({ to: user.email, name: user.displayName, url: link(ctx.config, "/delete-user", token), minutes: DELETE_ACCOUNT_MINUTES }),
+      ctx.logger,
+    );
+    await audit("auth.delete_requested", { target: user._id, ip: meta.ip }, ctx.logger);
+  }
+  return { deleted: false, message: "If an account exists for that email, a confirmation link to permanently delete it has been sent." };
+}
+
+export async function confirmDeleteUser(token, meta, ctx) {
+  const record = await consumeUserToken(token, TOKEN_PURPOSES.DELETE_ACCOUNT);
+  const user = await User.findById(record.user).lean();
+  if (!user || user.status === "deleted") {
+    throw new ApiError(400, "INVALID_OR_EXPIRED_TOKEN", "This link is invalid or has expired. Request a new one.");
+  }
+  const { analyses } = await eraseUserAccount(user, {
+    reason: "Deleted by the account owner via email confirmation",
+    sessionReason: "deleted_by_user",
+    passwordHash: await hashPassword(randomBytes(32).toString("base64url")),
+    revokeAllSessions,
+    vendorConflictMessage: ownVendorConflict,
+    ctx,
+  });
+  await audit("user.deleted_self", { actor: user._id, target: user._id, ip: meta.ip, details: { aiChecksDeleted: analyses, via: "email_token" } }, ctx.logger);
+  return { deleted: true, message: "Your account and personal data have been permanently deleted." };
 }

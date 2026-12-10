@@ -5,22 +5,13 @@ import { EXPORT_MAX_ROWS } from "../../lib/csv.js";
 import { rangeCondition, resolveRange } from "../../lib/dateRange.js";
 import { sendInBackground } from "../../services/email/mailer.js";
 import { accountInviteMessage } from "../../services/email/templates.js";
-import { AiAnalysis, AiUsageLog } from "../ai/ai.model.js";
-import { createUserToken, hashPassword } from "../auth/auth.service.js";
-import { TOKEN_PURPOSES, UserToken } from "../auth/userToken.model.js";
-import { SavedQuestion } from "../community/community.model.js";
-import { SiteFeedback } from "../feedback/feedback.model.js";
-import { Language } from "../languages/language.model.js";
-import { Notification } from "../notifications/notification.model.js";
-import { AllergyProfile } from "../personal/allergyProfile.model.js";
-import { SavedItem } from "../personal/savedItem.model.js";
-import { removeAvatar } from "../users/users.service.js";
-import { Vendor } from "../vendors/vendor.model.js";
+import { createUserToken, hashPassword, revokeAllSessions } from "../auth/auth.service.js";
+import { TOKEN_PURPOSES } from "../auth/userToken.model.js";
+import { eraseUserAccount } from "../users/eraseUser.js";
 import { ApiError } from "../../lib/ApiError.js";
 import { paginate } from "../../lib/pagination.js";
 import { escapeRegex } from "../../lib/text.js";
 import { audit } from "../audit/audit.model.js";
-import { revokeAllSessions } from "../auth/auth.service.js";
 import { Session } from "../auth/session.model.js";
 import { personalDataForAdmin } from "../personal/personal.service.js";
 import { toAdminUser, User } from "../users/user.model.js";
@@ -200,48 +191,16 @@ export async function bulkUsers(actor, { ids, action, reason }, meta, ctx) {
 export async function deleteUser(actor, targetId, { confirmEmail, reason }, meta, ctx) {
   const target = await loadManageableTarget(actor, targetId);
   if (confirmEmail.trim().toLowerCase() !== target.email) throw ApiError.validation([{ location: "body", path: "confirmEmail", message: "Type the account's email address exactly to confirm" }]);
-  const listings = await Vendor.countDocuments({ owner: target._id });
-  if (listings) throw ApiError.conflict(`This person owns ${listings} business listing${listings === 1 ? "" : "s"}. Remove or reassign ${listings === 1 ? "it" : "them"} in Vendors first.`, "USER_OWNS_VENDORS");
-
-  if (target.avatar?.key) await removeAvatar(target, { storage: ctx.storage, logger: ctx.logger }).catch(() => {});
-  const uid = target._id;
-  const [analyses] = await Promise.all([
-    AiAnalysis.deleteMany({ user: uid }).then((r) => r.deletedCount),
-    AiUsageLog.updateMany({ user: uid }, { user: null }),
-    AllergyProfile.deleteMany({ user: uid }),
-    SavedItem.deleteMany({ user: uid }),
-    SavedQuestion.deleteMany({ user: uid }),
-    Notification.deleteMany({ user: uid }),
-    UserToken.deleteMany({ user: uid }),
-    SiteFeedback.updateMany({ user: uid }, { user: null }),
-    Language.updateMany({ "reviewers.user": uid }, { $pull: { reviewers: { user: uid } } }),
-  ]);
-  await User.updateOne(
-    { _id: uid },
-    {
-      $set: {
-        email: `deleted-${uid}@deleted.invalid`,
-        displayName: "Deleted member",
-        passwordHash: await hashPassword(randomBytes(32).toString("base64url")),
-        status: "deleted",
-        statusReason: reason,
-        statusChangedAt: new Date(),
-        deletedAt: new Date(),
-        role: "user",
-        bio: "",
-        region: "",
-        country: null,
-        avatar: null,
-        allergenProfile: [],
-        mutedNotifications: [],
-        emailVerifiedAt: null,
-      },
-      $inc: { tokenVersion: 1 },
-    },
-  );
-  await revokeAllSessions(uid, "deleted_by_admin");
-  await audit("admin.user_deleted", { actor: actor._id, target: uid, ip: meta.ip, details: { reason, role: target.role, aiChecksDeleted: analyses } }, ctx.logger);
-  return { id: String(uid), status: "deleted" };
+  const { analyses } = await eraseUserAccount(target, {
+    reason,
+    sessionReason: "deleted_by_admin",
+    passwordHash: await hashPassword(randomBytes(32).toString("base64url")),
+    revokeAllSessions,
+    vendorConflictMessage: (listings) => `This person owns ${listings} business listing${listings === 1 ? "" : "s"}. Remove or reassign ${listings === 1 ? "it" : "them"} in Vendors first.`,
+    ctx,
+  });
+  await audit("admin.user_deleted", { actor: actor._id, target: target._id, ip: meta.ip, details: { reason, role: target.role, aiChecksDeleted: analyses } }, ctx.logger);
+  return { id: String(target._id), status: "deleted" };
 }
 
 // ─── roles ──────────────────────────────────────────────────────────────────

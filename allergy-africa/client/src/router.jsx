@@ -66,13 +66,16 @@ export const routes = [
       { path: "notifications", lazy: guarded(() => import("@/features/notifications/NotificationsPage.jsx"), "NotificationsPage") },
       { path: "feedback", lazy: page(() => import("@/features/feedback/FeedbackPage.jsx"), "FeedbackPage") },
       { path: "privacy", lazy: page(() => import("@/features/legal/LegalPage.jsx"), "PrivacyPage") },
+      { path: "privacy-policy", lazy: page(() => import("@/features/legal/LegalPage.jsx"), "PrivacyPage") },
       { path: "terms", lazy: page(() => import("@/features/legal/LegalPage.jsx"), "TermsPage") },
+      { path: "terms-and-conditions", lazy: page(() => import("@/features/legal/LegalPage.jsx"), "TermsPage") },
       { path: "login", lazy: page(() => import("@/features/auth/LoginPage.jsx"), "LoginPage") },
       { path: "register", lazy: page(() => import("@/features/auth/RegisterPage.jsx"), "RegisterPage") },
       { path: "forgot-password", lazy: page(() => import("@/features/auth/ForgotPasswordPage.jsx"), "ForgotPasswordPage") },
       { path: "reset-password", lazy: page(() => import("@/features/auth/ResetPasswordPage.jsx"), "ResetPasswordPage") },
       { path: "verify-email", lazy: page(() => import("@/features/auth/VerifyEmailPage.jsx"), "VerifyEmailPage") },
       { path: "confirm-email", lazy: page(() => import("@/features/auth/VerifyEmailPage.jsx"), "ConfirmEmailChangePage") },
+      { path: "delete-user", lazy: page(() => import("@/features/auth/DeleteUserPage.jsx"), "DeleteUserPage") },
       {
         path: "account",
         lazy: guarded(() => import("@/features/account/AccountLayout.jsx"), "AccountLayout"),
@@ -143,3 +146,6 @@ export const routes = [
 ];
 
 export const createRouter = () => createBrowserRouter(routes);
+
+
+

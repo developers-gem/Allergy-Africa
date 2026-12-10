@@ -14,6 +14,8 @@ export const authApi = {
   forgotPassword: (email) => http.post("/auth/forgot-password", { email }).then(unwrap),
   resetPassword: (body) => http.post("/auth/reset-password", body).then(unwrap),
   confirmEmailChange: (token) => http.post("/auth/confirm-email-change", { token }).then(unwrap),
+  deleteUser: (email) => http.post("/auth/delete-user", { email }).then(unwrap),
+  confirmDeleteUser: (token) => http.post("/auth/confirm-delete-user", { token }).then(unwrap),
 };
 
 export const accountApi = {

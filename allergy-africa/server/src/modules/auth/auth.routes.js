@@ -1,6 +1,6 @@
 import { Router } from "express";
 import { ApiError } from "../../lib/ApiError.js";
-import { authenticateUser } from "../../middleware/auth.js";
+import { authenticateUser, optionalAuthentication } from "../../middleware/auth.js";
 import { validate } from "../../middleware/validate.js";
 import { confirmEmailChange } from "../users/users.service.js";
 import { toPublicUser } from "../users/user.model.js";
@@ -28,6 +28,8 @@ export function authRoutes({ limiters }) {
   router.post("/refresh", cookieRequestGuard, controller.refresh);
   router.post("/logout", cookieRequestGuard, controller.logout);
   router.post("/logout-all", authenticateUser, controller.logoutAll);
+  router.post("/delete-user", limiters.emailIp, limiters.emailPerAddress, optionalAuthentication, validate({ body: emailBody }), controller.deleteUser);
+  router.post("/confirm-delete-user", limiters.tokenRedeem, validate({ body: tokenBody }), controller.confirmDeleteUser);
 
   // Mobile app: the same accounts and sessions, with the refresh token in the body instead of a cookie.
   router.post("/mobile/register", limiters.register, validate({ body: registerBody }), controller.mobileRegister);
