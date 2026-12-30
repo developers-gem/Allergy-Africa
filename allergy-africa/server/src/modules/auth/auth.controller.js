@@ -113,15 +113,6 @@ export async function resetPassword(req, res) {
 
 export async function deleteUser(req, res) {
   const result = await auth.deleteUserAccount({ email: req.valid.body.email, actor: req.user }, requestMeta(req), context(req));
-  if (result.deleted) {
-    clearRefreshCookie(res, req.app.locals.config);
-    return res.json({ data: result });
-  }
-  return res.status(202).json({ data: result });
-}
-
-export async function confirmDeleteUser(req, res) {
-  const result = await auth.confirmDeleteUser(req.valid.body.token, requestMeta(req), context(req));
   clearRefreshCookie(res, req.app.locals.config);
   return res.json({ data: result });
 }

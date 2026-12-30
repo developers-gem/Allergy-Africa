@@ -28,8 +28,7 @@ export function authRoutes({ limiters }) {
   router.post("/refresh", cookieRequestGuard, controller.refresh);
   router.post("/logout", cookieRequestGuard, controller.logout);
   router.post("/logout-all", authenticateUser, controller.logoutAll);
-  router.post("/delete-user", limiters.emailIp, limiters.emailPerAddress, optionalAuthentication, validate({ body: emailBody }), controller.deleteUser);
-  router.post("/confirm-delete-user", limiters.tokenRedeem, validate({ body: tokenBody }), controller.confirmDeleteUser);
+  router.post("/delete-user", limiters.auth, optionalAuthentication, validate({ body: emailBody }), controller.deleteUser);
 
   // Mobile app: the same accounts and sessions, with the refresh token in the body instead of a cookie.
   router.post("/mobile/register", limiters.register, validate({ body: registerBody }), controller.mobileRegister);

@@ -20,7 +20,6 @@ vi.mock("@/api/services.js", () => ({
     confirmEmailChange: vi.fn(),
     resetPassword: vi.fn(),
     deleteUser: vi.fn(),
-    confirmDeleteUser: vi.fn(),
   },
 }));
 
@@ -112,33 +111,26 @@ describe("auth screens", () => {
     expect(screen.getByRole("alert")).toHaveTextContent("incomplete");
   });
 
-  it("shows a warning dialog before deleting a user by registered email", async () => {
-    authApi.deleteUser.mockResolvedValue({ deleted: false, message: "Confirmation link sent." });
-    renderRoute(<DeleteUserPage />, "/delete-user");
+  it("shows confirmation screen before deleting a user and redirects to login after deletion", async () => {
+    authApi.deleteUser.mockResolvedValue({ deleted: true, message: "User has been deleted." });
+    const router = renderRoute(<DeleteUserPage />, "/delete-user");
 
     await userEvent.click(screen.getByRole("button", { name: "Delete user" }));
     expect(screen.getByText("Enter a valid registered email address")).toBeInTheDocument();
-    expect(screen.queryByRole("alertdialog")).not.toBeInTheDocument();
+    expect(authApi.deleteUser).not.toHaveBeenCalled();
 
     await userEvent.type(screen.getByLabelText("Registered email address"), "ada@example.com");
     await userEvent.click(screen.getByRole("button", { name: "Delete user" }));
 
-    const dialog = await screen.findByRole("alertdialog");
-    expect(dialog).toHaveTextContent(/Warning: Permanently delete this user\?/);
-    expect(dialog).toHaveTextContent(/ada@example\.com/);
+    expect(await screen.findByText("Do you want to delete?")).toBeInTheDocument();
+    expect(screen.getByRole("alert")).toHaveTextContent(/ada@example\.com/);
     expect(authApi.deleteUser).not.toHaveBeenCalled();
 
     await userEvent.click(screen.getByRole("button", { name: "Confirm delete" }));
     expect(authApi.deleteUser).toHaveBeenCalledWith("ada@example.com");
-    expect(await screen.findByRole("status")).toHaveTextContent("Confirmation link sent.");
-  });
+    expect(await screen.findByRole("status")).toHaveTextContent(/User has been deleted\./);
 
-  it("confirms permanent deletion when opened with a deletion token", async () => {
-    authApi.confirmDeleteUser.mockResolvedValue({ deleted: true, message: "Account deleted." });
-    renderRoute(<DeleteUserPage />, "/delete-user?token=abcdefghijklmnopqrstuvwxyz");
-    expect(await screen.findByRole("alert")).toHaveTextContent(/Warning:/);
-    await userEvent.click(screen.getByRole("button", { name: "Confirm permanent deletion" }));
-    expect(authApi.confirmDeleteUser).toHaveBeenCalledWith("abcdefghijklmnopqrstuvwxyz");
-    expect(await screen.findByRole("status")).toHaveTextContent("Account deleted.");
+    expect(await screen.findByText("login page", {}, { timeout: 3000 })).toBeInTheDocument();
+    expect(router.state.location.state.notice).toBe("User has been deleted.");
   });
 });

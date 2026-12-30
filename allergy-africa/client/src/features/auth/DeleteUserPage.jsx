@@ -1,75 +1,42 @@
 import { useMutation } from "@tanstack/react-query";
-import { useState } from "react";
-import { Link } from "react-router";
+import { useEffect, useState } from "react";
+import { Link, useNavigate } from "react-router";
 import { authApi } from "@/api/services.js";
-import { ConfirmDialog } from "@/components/common/ConfirmDialog.jsx";
 import { Notice } from "@/components/common/Notice.jsx";
 import { buttonClass } from "@/components/common/button.js";
 import { Field, FormError, inputClass, SubmitButton } from "@/components/form/Field.jsx";
 import { useAuth } from "@/context/AuthContext.jsx";
 import { AuthCard } from "./AuthCard.jsx";
-import { useTokenFromUrl } from "./useTokenFromUrl.js";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const REDIRECT_DELAY_MS = 1500;
 
 export function DeleteUserPage() {
-  const token = useTokenFromUrl();
+  const navigate = useNavigate();
   const { isAuthenticated, endSession } = useAuth();
   const [email, setEmail] = useState("");
   const [emailError, setEmailError] = useState("");
-  const [confirmOpen, setConfirmOpen] = useState(false);
+  const [step, setStep] = useState("form"); // form | confirm | done
 
-  const requestDelete = useMutation({
+  const deleteMutation = useMutation({
     mutationFn: () => authApi.deleteUser(email.trim()),
-    onSuccess: (data) => {
-      setConfirmOpen(false);
-      if (data?.deleted && isAuthenticated) {
-        endSession("Your account and personal data have been permanently deleted.");
-      }
-    },
-  });
-
-  const confirmToken = useMutation({
-    mutationFn: () => authApi.confirmDeleteUser(token),
     onSuccess: () => {
       if (isAuthenticated) {
-        endSession("Your account and personal data have been permanently deleted.");
+        endSession("User has been deleted.");
       }
+      setStep("done");
     },
   });
 
-  if (token) {
-    return (
-      <AuthCard
-        title="Confirm account deletion"
-        subtitle="Permanent erasure of your AllergyAfrica account."
-        footer={<Link to="/" className="font-semibold text-primary-ink underline">Back to home</Link>}
-      >
-        {confirmToken.isSuccess ? (
-          <Notice tone="info" role="status">
-            {confirmToken.data?.message || "Your account and personal data have been permanently deleted."}
-          </Notice>
-        ) : (
-          <div className="space-y-4">
-            <Notice tone="danger" role="alert">
-              <strong>Warning:</strong> Permanently deleting your account erases your email, profile, allergy profile, saved items, AI check history, notifications, and active sessions. This cannot be undone.
-            </Notice>
-            <FormError error={confirmToken.error} />
-            <button
-              type="button"
-              disabled={confirmToken.isPending}
-              onClick={() => confirmToken.mutate()}
-              className={buttonClass({ variant: "danger", className: "w-full" })}
-            >
-              {confirmToken.isPending ? "Deleting…" : "Confirm permanent deletion"}
-            </button>
-          </div>
-        )}
-      </AuthCard>
-    );
-  }
+  useEffect(() => {
+    if (step !== "done") return undefined;
+    const timer = setTimeout(() => {
+      navigate("/login", { replace: true, state: { notice: "User has been deleted." } });
+    }, REDIRECT_DELAY_MS);
+    return () => clearTimeout(timer);
+  }, [step, navigate]);
 
-  const handleFormSubmit = (e) => {
+  const handleContinue = (e) => {
     e.preventDefault();
     const cleaned = email.trim();
     if (!EMAIL_RE.test(cleaned)) {
@@ -77,9 +44,59 @@ export function DeleteUserPage() {
       return;
     }
     setEmailError("");
-    requestDelete.reset();
-    setConfirmOpen(true);
+    deleteMutation.reset();
+    setStep("confirm");
   };
+
+  if (step === "done") {
+    return (
+      <AuthCard
+        title="User deleted"
+        footer={<Link to="/login" className="font-semibold text-primary-ink underline">Go to sign in</Link>}
+      >
+        <Notice tone="info" role="status">
+          User has been deleted. Redirecting to sign in…
+        </Notice>
+      </AuthCard>
+    );
+  }
+
+  if (step === "confirm") {
+    return (
+      <AuthCard
+        title="Do you want to delete?"
+        subtitle="This action will permanently delete the account from the database."
+      >
+        <div className="space-y-4">
+          <Notice tone="danger" role="alert">
+            Are you sure you want to permanently delete <strong>{email.trim().toLowerCase()}</strong>? Your profile, allergy profile, saved items, AI check history, and active sessions will be erased and cannot be recovered.
+          </Notice>
+          <FormError error={deleteMutation.error} />
+          <div className="flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
+            <button
+              type="button"
+              disabled={deleteMutation.isPending}
+              onClick={() => {
+                deleteMutation.reset();
+                setStep("form");
+              }}
+              className={buttonClass({ variant: "outline", className: "w-full sm:w-auto" })}
+            >
+              Cancel
+            </button>
+            <button
+              type="button"
+              disabled={deleteMutation.isPending}
+              onClick={() => deleteMutation.mutate()}
+              className={buttonClass({ variant: "danger", className: "w-full sm:w-auto" })}
+            >
+              {deleteMutation.isPending ? "Deleting…" : "Confirm delete"}
+            </button>
+          </div>
+        </div>
+      </AuthCard>
+    );
+  }
 
   return (
     <AuthCard
@@ -87,56 +104,25 @@ export function DeleteUserPage() {
       subtitle="Enter your registered email address to permanently delete your account."
       footer={<Link to="/login" className="font-semibold text-primary-ink underline">Back to sign in</Link>}
     >
-      {requestDelete.isSuccess ? (
-        <Notice tone="info" role="status">
-          {requestDelete.data?.message}
-        </Notice>
-      ) : (
-        <form noValidate className="space-y-4" onSubmit={handleFormSubmit}>
-          <Field
-            label="Registered email address"
-            error={emailError || requestDelete.error?.fieldErrors?.().email}
-          >
-            <input
-              className={inputClass}
-              type="email"
-              autoComplete="email"
-              placeholder="you@example.com"
-              value={email}
-              onChange={(e) => {
-                setEmail(e.target.value);
-                if (emailError) setEmailError("");
-              }}
-              required
-            />
-          </Field>
-          <FormError error={requestDelete.error} />
-          <SubmitButton
-            busy={requestDelete.isPending}
-            className="w-full bg-destructive text-destructive-foreground hover:bg-destructive/90"
-          >
-            Delete user
-          </SubmitButton>
-        </form>
-      )}
-
-      <ConfirmDialog
-        open={confirmOpen}
-        tone="danger"
-        title="Warning: Permanently delete this user?"
-        confirmLabel="Confirm delete"
-        busy={requestDelete.isPending}
-        error={requestDelete.error}
-        onCancel={() => setConfirmOpen(false)}
-        onConfirm={() => requestDelete.mutate()}
-      >
-        <p>
-          You are about to request permanent deletion for <strong>{email.trim().toLowerCase()}</strong>.
-        </p>
-        <p>
-          This action cannot be undone. Your profile, email, allergy profile, saved items, AI check history, notifications, and active sessions will be permanently erased (accounts with vendor listings must remove or reassign them first).
-        </p>
-      </ConfirmDialog>
+      <form noValidate className="space-y-4" onSubmit={handleContinue}>
+        <Field label="Registered email address" error={emailError}>
+          <input
+            className={inputClass}
+            type="email"
+            autoComplete="email"
+            placeholder="you@example.com"
+            value={email}
+            onChange={(e) => {
+              setEmail(e.target.value);
+              if (emailError) setEmailError("");
+            }}
+            required
+          />
+        </Field>
+        <SubmitButton className="w-full bg-destructive text-destructive-foreground hover:bg-destructive/90">
+          Delete user
+        </SubmitButton>
+      </form>
     </AuthCard>
   );
 }
